@@ -7,7 +7,7 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 ## 1. Vender SaaS do zero (Gabriel Costa, The Members)
 - **Fonte:** https://youtu.be/Yct8raiNEBo
 - **Data:** 2026-12-07
-- **Estudo completo:** `estudo-vender-saas.md`
+- **Estudo completo:** `/home/user/estudo-vender-saas.md`
 - **Status:** estudado, ainda não aplicado.
 
 **Pontos aplicáveis:**
@@ -54,7 +54,7 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 ## 3. Storytelling "In this world..." (atenção e retenção)
 - **Fonte:** vídeo do Drive (id 1tZLalRKLa4XB4ufZHm8XCoWicNtnzQ5y), coletânea de histórias curtas em Roblox, em inglês.
 - **Data:** 2026-12-07
-- **Estudo completo:** `estudo-storytelling-nesse-mundo.md`
+- **Estudo completo:** `/home/user/estudo-storytelling-nesse-mundo.md`
 - **Status:** estudado (mecanismo de atração). Roteiro do RelayVoid pendente de dados reais.
 
 **Pontos aplicáveis:**
@@ -142,7 +142,7 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 ## 6. Vídeo "Waz" (squad.com): agente de WhatsApp, dor + prova + CTA
 - **Fonte:** https://drive.google.com/file/d/12nfJhCqlSKQRFX4tnB27_Yk9XV9ZrfJO/view
 - **Data:** 2026-12-08
-- **Estudo completo:** `estudo-video-waz-squad.md`
+- **Estudo completo:** `/home/user/estudo-video-waz-squad.md`
 - **Status:** estudado pelos quadros e legendas (áudio não transcrito: Gemini com erro 503/502).
 
 **Pontos aplicáveis:**
@@ -217,7 +217,7 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 - [ ] Adicionar música ao vídeo 5. Os efeitos sonoros já estão. O Pixabay bloqueia downloads daqui; o Mixkit funciona. Dá para usar a mesma faixa do vídeo 7 (Infinity).
 - [ ] Voz do vídeo 5. No vídeo 7 usei Gabriel - Casual (há um take B no flow da ElevenLabs). Plano gratuito: 6.204 de 10.000 caracteres restantes em 2026-12-08 (renova em 2026-12-31). Conferir se o plano gratuito permite uso comercial antes de publicar. Outras vozes pt-BR: Davi, Marcio - Viral Hook Narrator, Isabela - Commercial & Corporate, Samuel - Deep & Corporate.
 - [x] Música (Mixkit): escolhida Infinity (Arulo), usada no vídeo 7. Licença Mixkit Stock Music Free: permite uso em redes e anúncios, sem crédito obrigatório. Outras candidatas: Close Up, Motivating Mornings.
-- [ ] Criar repositório privado `estudos-aplicaveis` no GitHub (o Claude não consegue criar daqui) e salvar estes arquivos nele.
+- [x] Repositório privado criado: `caiosantosb222-dotcom/Estudos-aplicaveis`. Estudos enviados em 2026-12-08.
 
 ## Como usar
 - Mande um vídeo novo: eu transcrevo, estudo e adiciono uma seção aqui.
