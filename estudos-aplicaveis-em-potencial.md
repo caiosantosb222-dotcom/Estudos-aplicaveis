@@ -390,8 +390,10 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 - **Render longo em trechos paralelos** com início e fim em múltiplos de 1/30 s: junta sem emenda em 120, 60 e 30 q/s.
 
 **Resultados da aplicação:**
-- (preencher com os números do render final)
-- **Opinião do usuário:** (preencher)
+- **Portões no render final:** G0, G2, G3 e G5 passam (35,20 s com áudio; pausa final de 1,20 s; último plano com 13 % do filme). G1 e G4 no olho: texto da prova com 0,040 da altura ou mais; um destaque por quadro. Movimento médio de 6,0/255 (faixa humana 4,4 a 9,8).
+- **Conferência final pegou e corrigiu:** texto da lista e do painel abaixo de 0,04 da altura (agora 0,040); cartão "Cancela" vazio por 0,5 s (agora a linha vem impressa); 0,7 s de imagem parada em "Sem trocar" (agora a luz do fundo anda).
+- **Render:** 4 trechos paralelos, cerca de 20 min; as correções re-renderizaram só 8,8–26,4 s (cerca de 10 min) e juntaram sem recodificar, sem emenda visível.
+- **Opinião do usuário:** (aguardando)
 
 ---
 

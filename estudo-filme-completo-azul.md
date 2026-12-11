@@ -41,4 +41,16 @@ Entre 28,6 e 29,1 s, a linha do chão inclina até ~12° (desce para a direita) 
 - **Imagens com nome único** a cada visualização (o leitor guarda a imagem pelo caminho).
 
 ## Resultados
-(preencher com os números do render final)
+- **Arquivos:** `film/completo/final/relayvoid_azul_120fps.mp4` (também `_60fps` e `_30fps`), 35,2 s, 1080×1920, com a mixagem aprovada. Referência ao lado: `relayvoid_azul_comparativo_referencia.mp4`.
+- **Portões (look.py e lint.mjs no render final):** G0, G2, G3 e G5 passam. G0: 35,20 s com áudio (120, 60 e 30 q/s). G2: nenhum trecho vazio. G3: pausa final de 1,20 s, último plano com 13 % do filme. G5: só o aviso D1 da frase partida "do seu / negócio." (menos de 1,2 s, como na referência). G1 e G4 no olho: texto da prova com 0,040 da altura ou mais; um destaque por quadro. Movimento médio de 6,0/255 (faixa humana 4,4 a 9,8). Som: −14,3 LUFS, pico −1,3 dBFS.
+- **Tempo de render:** 4 trechos de 8,8 s em paralelo, cerca de 20 min (4.232 amostras por trecho, 4 a 5 amostras/s por processo, 4 núcleos). As correções finais re-renderizaram só 8,8–26,4 s em 4 pedaços de 4,4 s (cerca de 10 min) e juntaram com os trechos antigos sem recodificar.
+- **Emendas:** a diferença entre quadros nas junções é igual à dos quadros vizinhos. Não aparece emenda.
+- **O que a conferência final pegou:**
+  - **Texto da prova pequeno (G1):** a lista com 5 itens ficava com 0,038 da altura e o painel, com 0,033 (encolhia para 0,74). Agora ficam com 0,040 e o painel tem a altura do da referência.
+  - **Cartão vazio:** "Cancela" entrava 0,5 s depois do cartão. Agora a linha já vem impressa quando o cartão vira, como na referência.
+  - **Imagem parada:** 0,7 s parados em "Sem trocar". A luz do fundo agora anda até 21,9 s (maior trecho parado: 0,43 s).
+- **Ferramenta:** `ferramentas/checar_emendas.py` mede a diferença entre quadros em cada junção.
+- **Lições:**
+  - Medir o tamanho do texto no render final, não no código: o painel encolhia durante a animação.
+  - Um trecho parado se resolve com a luz do fundo andando, sem mexer na ação.
+  - Para corrigir só uma parte, cortar em múltiplos de 1/30 s e juntar com concat sem recodificar.
