@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="v1">
+<head>
+<meta charset="utf-8">
+<title>RelayVoid - abertura (4 s)</title>
+<meta name="viewport" content="width=1080, height=1920">
+<link rel="stylesheet" href="../runtime/fonts.css">
+<link rel="stylesheet" href="themes.css">
+<style>
+@font-face{font-family:"Instrument Serif";src:url(../assets/fonts/InstrumentSerif-Regular.ttf) format("truetype");font-style:normal;font-weight:400}
+@font-face{font-family:"Instrument Serif";src:url(../assets/fonts/InstrumentSerif-Italic.ttf) format("truetype");font-style:italic;font-weight:400}
+@font-face{font-family:"Bricolage Grotesque";src:url(../assets/fonts/BricolageGrotesque.ttf) format("truetype");font-weight:200 800;font-stretch:75% 100%}
+
+/* opening-only tokens: glass tiles of the ring, the card, the faint grid, depth and light */
+:root[data-theme="v1"]{
+  --tg:linear-gradient(155deg,rgba(255,255,255,.22) 0%,rgba(255,255,255,.08) 52%,rgba(255,255,255,.04) 100%);
+  --tEdge:rgba(255,255,255,.34); --tEdgeW:2px; --tSh:0 24px 48px rgba(8,16,120,.34),inset 0 2px 0 rgba(255,255,255,.28);
+  --icon:#ffffff; --iconFx:drop-shadow(0 0 8px rgba(205,222,255,.9)) drop-shadow(0 0 26px rgba(130,165,255,.55));
+  --skew:-9deg; --vg:rgba(9,16,112,.62); --lightRGB:130,168,255; --floodRGB:150,190,255;
+  --cBg:linear-gradient(160deg,rgba(255,255,255,.16),rgba(255,255,255,.05)); --cEdge:3px solid rgba(255,255,255,.52); --cSh:0 44px 90px rgba(8,10,70,.40),inset 0 0 50px rgba(255,255,255,.05);
+  --gfBg:linear-gradient(165deg,rgba(80,104,255,.30),rgba(80,104,255,.18)); --gfEdge:2px solid rgba(255,255,255,.8); --gfIcon:#ffffff; --gfSh:0 10px 26px rgba(30,40,140,.10);
+}
+:root[data-theme="v2"]{
+  --tg:linear-gradient(155deg,rgba(255,232,214,.24) 0%,rgba(255,214,190,.09) 52%,rgba(255,200,180,.04) 100%);
+  --tEdge:rgba(255,214,170,.42); --tEdgeW:2px; --tSh:0 24px 48px rgba(62,8,52,.38),inset 0 2px 0 rgba(255,238,220,.32);
+  --icon:#ffc96e; --iconFx:drop-shadow(0 0 8px rgba(255,190,92,.9)) drop-shadow(0 0 28px rgba(255,130,64,.5));
+  --skew:0deg; --vg:rgba(52,8,46,.60); --lightRGB:255,140,96; --floodRGB:255,170,110;
+  --cBg:linear-gradient(160deg,rgba(255,236,224,.16),rgba(255,236,224,.05)); --cEdge:3px solid rgba(255,214,170,.58); --cSh:0 44px 90px rgba(30,20,50,.40),inset 0 0 50px rgba(255,255,255,.05);
+  --gfBg:linear-gradient(165deg,rgba(240,106,74,.28),rgba(212,61,106,.16)); --gfEdge:2px solid rgba(255,255,255,.8); --gfIcon:#ffffff; --gfSh:0 10px 26px rgba(120,40,60,.10);
+}
+:root[data-theme="v3"]{
+  --tg:#ffffff; --tEdge:#1e0b5c; --tEdgeW:5px; --tSh:10px 10px 0 #1e0b5c;
+  --icon:#5b2ff0; --iconFx:none;
+  --skew:-6deg; --vg:rgba(36,12,120,.34); --lightRGB:150,116,255; --floodRGB:180,150,255;
+  --cBg:#1e0b5c; --cEdge:7px solid #ffe14a; --cSh:16px 16px 0 rgba(20,6,64,.85);
+  --gfBg:rgba(255,225,74,.55); --gfEdge:4px solid rgba(30,11,92,.30); --gfIcon:#ffffff; --gfSh:none;
+}
+
+*{box-sizing:border-box}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:var(--main)}
+#main{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;background:var(--main);color:var(--onD);font-family:var(--ft);font-weight:var(--fwt)}
+.scene{position:absolute;inset:0;overflow:hidden;visibility:hidden}
+.cam{position:absolute;inset:0;transform-origin:540px 960px}
+.ov{position:absolute;inset:0;pointer-events:none}
+.vign{background:radial-gradient(ellipse 118% 82% at 50% 47%,rgba(0,0,0,0) 38%,var(--vg) 100%)}
+/* ring tiles: billboards; every state is written per frame from the 3D ring */
+.tile{position:absolute;left:0;top:0;width:218px;height:218px;margin:-109px 0 0 -109px;border-radius:52px;
+  background:var(--tg);border:var(--tEdgeW) solid var(--tEdge);box-shadow:var(--tSh)}
+.tile svg{position:absolute;left:50%;top:50%;width:96px;height:92px;margin:-44px 0 0 -48px;overflow:visible;filter:var(--iconFx)}
+/* headline blocks */
+.tb{position:absolute;left:0;top:0;display:flex;flex-direction:column;align-items:flex-start;white-space:pre;transform-origin:0 0}
+.tb.c{align-items:center}
+.ln{display:block;line-height:1}
+.sm{font-family:var(--ft);font-weight:600;color:var(--onD2);letter-spacing:-.02em}
+.big{font-family:var(--fd);font-weight:var(--fwd);font-style:var(--ita);font-stretch:var(--fsd);letter-spacing:var(--lsd);color:var(--onD);line-height:.92}
+.sk{display:inline-block;transform:skewX(var(--skew))}
+/* the glass card ("comprou em" / "outro lugar.") */
+.card{position:absolute;left:0;top:0;border-radius:64px;background:var(--cBg);border:var(--cEdge);box-shadow:var(--cSh)}
+/* B: faint grid tiles round the app tile */
+.gt{position:absolute;width:300px;height:300px;margin:-150px 0 0 -150px;border-radius:72px;background:var(--gfBg);border:var(--gfEdge);box-shadow:var(--gfSh)}
+.gt svg{position:absolute;left:50%;top:50%;width:120px;height:115px;margin:-55px 0 0 -60px;overflow:visible}
+.pill{display:inline-block;background:var(--pillBg);color:var(--pillInk);border-radius:44px;padding:30px 60px 34px;font-size:92px;font-weight:700;white-space:pre;line-height:1;letter-spacing:-.025em;
+  box-shadow:0 18px 40px rgba(20,10,60,.22)}
+:root[data-theme="v3"] .pill{box-shadow:8px 8px 0 rgba(20,6,64,.55)}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute">
+  <filter id="hb" x="-60%" y="-20%" width="220%" height="140%" color-interpolation-filters="sRGB"><feGaussianBlur id="hbg" stdDeviation="0 0"/></filter>
+</svg>
+<div id="main" data-composition-id="main" data-width="1080" data-height="1920">
+
+<!-- A  0.00-2.135  ring of chat tiles: "Você respondeu tarde." then "e o cliente" -->
+<section id="sA" class="scene">
+  <div id="camA" class="cam">
+    <div class="ov" style="background:var(--gD)"></div>
+    <div id="lightA" class="ov" style="background:radial-gradient(1000px 1000px at 8% 96%,rgba(var(--lightRGB),.85),rgba(var(--lightRGB),0) 70%)"></div>
+    <div id="floodA" class="ov" style="opacity:0;background:radial-gradient(1500px 1700px at 32% 64%,rgba(var(--floodRGB),.80),rgba(var(--floodRGB),0) 74%)"></div>
+    <div id="ringA" class="ov"></div>
+    <div id="cardA" class="card" style="opacity:0"></div>
+    <div id="txtA1" class="tb">
+      <span id="a1" class="ln sm">Você</span>
+      <span id="a2" class="ln sm">respondeu</span>
+      <span id="a3" class="ln big"><span class="sk">tarde.</span></span>
+    </div>
+    <div id="txtA2" class="tb c">
+      <span id="a4" class="ln sm">e o</span>
+      <span id="a5" class="ln big"><span class="sk">cliente</span></span>
+    </div>
+    <div class="ov vign"></div>
+  </div>
+</section>
+
+<!-- A3  2.135-3.25  the card grows out of "e o"; "outro lugar." crashes into it -->
+<section id="sA3" class="scene">
+  <div id="camA3" class="cam">
+    <div class="ov" style="background:var(--gLoss)"></div>
+    <div id="hitA3" class="ov" style="background:var(--gHit);opacity:0"></div>
+    <div id="desatA3" class="ov" style="background:var(--gDesat);opacity:0"></div>
+    <div style="position:absolute;inset:0;perspective:1500px;perspective-origin:540px 915px">
+      <div id="cardA3w" style="position:absolute;left:0;top:0;width:0;height:0;transform-style:preserve-3d">
+        <div id="cardA3" class="card">
+          <span id="a6" style="position:absolute;left:0;top:0;font-size:72px;font-weight:600;color:var(--onD);white-space:pre;line-height:1;letter-spacing:-.02em">comprou em</span>
+          <span id="a7" class="big" style="position:absolute;left:0;top:0;white-space:pre;line-height:.96"><span class="sk">outro
+lugar.</span></span>
+        </div>
+      </div>
+    </div>
+    <div class="ov vign" style="opacity:.7"></div>
+  </div>
+</section>
+
+<!-- B  3.25-4.00  the app tile rushes in, the camera pulls back over the grid of waiting chats -->
+<section id="sB" class="scene">
+  <div id="camB" class="cam">
+    <div class="ov" style="background:var(--gL)"></div>
+    <div id="worldB" style="position:absolute;left:0;top:0;width:0;height:0;transform-origin:0 0">
+      <div id="gridB"></div>
+      <div id="appB" style="position:absolute;left:-150px;top:-150px;width:300px;height:300px;border-radius:76px;background:var(--app);
+        box-shadow:inset 0 4px 0 rgba(255,255,255,.45),0 24px 50px rgba(30,20,90,.28);display:flex;align-items:center;justify-content:center">
+        <svg viewBox="0 0 100 100" width="170" height="170"><path d="M50 18c-19.9 0-36 13.4-36 30 0 8.6 4.3 16.3 11.3 21.8L22 84l15.2-7.4c3.9 1.3 8.2 1.9 12.8 1.9 19.9 0 36-13.4 36-30S69.9 18 50 18z" style="fill:#fff"/>
+          <circle cx="35" cy="48.5" r="4.6" style="fill:var(--chkInk)"/><circle cx="50" cy="48.5" r="4.6" style="fill:var(--chkInk)"/><circle cx="65" cy="48.5" r="4.6" style="fill:var(--chkInk)"/></svg>
+      </div>
+    </div>
+  </div>
+  <div id="pillB" style="position:absolute;left:540px;top:0;width:0;height:0">
+    <span id="pb" class="pill" style="position:absolute;left:0;top:0">enquanto</span>
+  </div>
+</section>
+
+<div id="leakInv" class="ov" style="opacity:0;backdrop-filter:invert(1) hue-rotate(180deg) saturate(.75);-webkit-backdrop-filter:invert(1) hue-rotate(180deg) saturate(.75)"></div>
+<div id="leak" class="ov" style="background:var(--leak);opacity:0"></div>
+<div id="white" class="ov" style="background:var(--white);opacity:0"></div>
+</div>
+
+<script>
+'use strict';
+const DUR = 4.0;
+const $ = s => document.querySelector(s);
+const root = document.documentElement, THEME = root.dataset.theme, FLAT = THEME === 'v3';
+const MARKD = 'M331.5 429.5 A68 68 0 0 1 399.5 361.5 H854 A68 68 0 0 1 922 429.5 V784.5 A50 50 0 0 1 872 834.5 H456.61 Q447.5 834.5 441.06 840.94 L363.94 918.06 A19 19 0 0 1 331.5 904.63 Z';
+const markSVG = (fill, stroke) => `<svg viewBox="306 336 642 614"><path d="${MARKD}" style="fill:${fill};stroke:${stroke};stroke-width:${FLAT ? 34 : 0}px;stroke-linejoin:round"/></svg>`;
+
+/* ---------- math: every value below is a pure function of time ---------- */
+const clamp = (x, a = 0, b = 1) => x < a ? a : x > b ? b : x;
+const lerp = (a, b, u) => a + (b - a) * u;
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const sm = u => u * u * (3 - 2 * u);
+const xOut = k => u => (1 - Math.exp(-k * u)) / (1 - Math.exp(-k));
+const pIn = p => u => Math.pow(u, p);
+const n2 = v => Math.round(v * 100) / 100;
+const n3 = v => Math.round(v * 1000) / 1000;
+const mixc = (a, b, u) => a.map((x, i) => Math.round(x + (b[i] - x) * u));
+const rgb = c => `rgb(${c[0]},${c[1]},${c[2]})`;
+const rgba = (c, a) => `rgba(${c[0]},${c[1]},${c[2]},${n2(clamp(a, 0, .99))})`;
+// monotone C1 curve through keys [[t, v], ...] (Fritsch-Butland slopes): no overshoot, no kinks; flat outside the keys unless an end slope is given
+function mono(keys, o = {}) {
+  const n = keys.length, T = keys.map(k => k[0]), V = keys.map(k => k[1]), d = [], m = new Array(n);
+  for (let i = 0; i < n - 1; i++) d.push((V[i + 1] - V[i]) / (T[i + 1] - T[i]));
+  for (let i = 1; i < n - 1; i++) {
+    const h0 = T[i] - T[i - 1], h1 = T[i + 1] - T[i];
+    m[i] = d[i - 1] * d[i] <= 0 ? 0 : 3 * (h0 + h1) / ((2 * h1 + h0) / d[i - 1] + (h1 + 2 * h0) / d[i]);
+  }
+  const end = (dd, mm) => (dd * mm <= 0 ? 0 : Math.sign(dd) * Math.min(Math.abs(mm), 3 * Math.abs(dd)));
+  m[0] = o.s0 === undefined ? 0 : end(d[0], o.s0 === 'lin' ? d[0] : o.s0);
+  m[n - 1] = o.s1 === undefined ? 0 : end(d[n - 2], o.s1 === 'lin' ? d[n - 2] : o.s1);
+  return t => {
+    if (t <= T[0]) return V[0];
+    if (t >= T[n - 1]) return V[n - 1] + (o.x1 ? m[n - 1] * (t - T[n - 1]) : 0);
+    let i = 0; while (t > T[i + 1]) i++;
+    const h = T[i + 1] - T[i], u = (t - T[i]) / h, u2 = u * u, u3 = u2 * u;
+    return (2 * u3 - 3 * u2 + 1) * V[i] + (u3 - 2 * u2 + u) * h * m[i] + (-2 * u3 + 3 * u2) * V[i + 1] + (u3 - u2) * h * m[i + 1];
+  };
+}
+
+/* ---------- theme colours used by the script ---------- */
+const PAL = {
+  v1: { gA: [205, 222, 255], gB: [110, 150, 255], acc: [255, 255, 255], aA: [170, 205, 255], aB: [70, 120, 255], loss: [255, 107, 94], lA: [255, 150, 140], lB: [255, 90, 80] },
+  v2: { gA: [255, 228, 196], gB: [255, 140, 80], acc: [255, 201, 110], aA: [255, 196, 100], aB: [255, 120, 60], loss: [213, 226, 243], lA: [220, 232, 250], lB: [160, 185, 225] },
+  v3: { gA: [255, 255, 255], gB: [255, 255, 255], acc: [255, 225, 74], aA: [255, 225, 74], aB: [255, 225, 74], loss: [255, 77, 63], lA: [255, 77, 63], lB: [255, 77, 63], ink: [30, 11, 92] }
+}[THEME];
+// glow of a headline word: k = 1 settled, k > 1 white-hot arrival. The flat theme casts a hard ink shadow instead of light.
+const glow = (A, B, k) => FLAT
+  ? `${n2(7 * Math.min(k, 1.2))}px ${n2(7 * Math.min(k, 1.2))}px 0px ${rgba(PAL.ink, .97)}`
+  : `0px 0px ${n2(14 * k)}px ${rgba(A, .85 * Math.min(k, 1.15))}, 0px 0px ${n2(46 * k)}px ${rgba(B, .55 * Math.min(k, 1.5))}, 0px 0px ${n2(120 * k)}px ${rgba(B, .26 * Math.min(k, 2))}`;
+
+/* =====================================================================
+   A  the ring, measured on the reference frame by frame (23.976 fps):
+   - spin, clockwise: w = 35 + 101 e^-(t-.334)/.449 deg/s, then from 1.38 s + 373.5 (t-1.38)^1.5 and from 1.95 s + 2600 (t-1.95)^1.5
+     (the whip into the cut: 190, 237, 286, 319, 457 deg/s measured at 1.94, 1.98, 2.02, 2.06, 2.11 s)
+   - ring radius 549 px at .29 s settling to 461 px (tau .269 s); camera push through the ring 1 + .678 (t-1.1)^2.95 + 3 (t-1.95)^1.6
+     (ring radius 1.53, 1.68, 1.81, 1.96 x rest at 2.00, 2.04, 2.09, 2.13 s)
+   - the ring arrives steeply tilted (near tiles big, far tiles tiny) and settles flat by ~.9 s while its near side
+     sweeps round (left at .21 s, top-left at .3 s, bottom at .5 s, top-left again at .67 s)
+   - ring centre slides from (446, 918) to (525, 960), tau .27 s
+   ===================================================================== */
+const P = 1100, NT = 8;
+const thetaRaw = t => 35 * t - 101 * .449 * Math.exp(-(t - .334) / .449) + (t > 1.38 ? 373.5 / 2.5 * Math.pow(t - 1.38, 2.5) : 0) + (t > 1.95 ? 1040 * Math.pow(t - 1.95, 2.5) : 0);
+const TH0 = 22.8 - thetaRaw(1.25);                       // at 1.25 s the tiles sit at 22.8 deg + k 45 deg, as in the reference
+const RHO = t => 461 + 88 * Math.exp(-(t - .29) / .269);
+const PUSH = t => (t > 1.1 ? 1 + .678 * Math.pow(t - 1.1, 2.95) : 1) + (t > 1.95 ? 3.0 * Math.pow(t - 1.95, 1.6) : 0);
+const CX = t => 525 - 79 * Math.exp(-(t - .29) / .272), CY = t => 960 - 42 * Math.exp(-(t - .29) / .30);
+const TILT = mono([[0, 66], [.21, 58], [.29, 55], [.334, 50], [.375, 34], [.417, 20], [.5, 15], [.584, 15.5], [.667, 14], [.75, 10], [.834, 6.5], [1.0, 2.5], [1.25, 0]]);
+const NEAR = mono([[0, 160], [.21, 180], [.29, 205], [.334, 250], [.417, 360], [.5, 460], [.584, 530], [.667, 585], [.75, 615], [.834, 630], [1.0, 640], [1.3, 645]]);
+const tiltP = t => 16 * Math.pow(seg(t, 1.45, 2.135), 1.6), DIRP = 35;
+const FOCUS = t => 1 - .1 * Math.exp(-t / .3);
+
+/* headline 1, measured on the white core of the big word (x, y of its centre, tilt, scale) */
+const X1 = mono([[.06, 597], [.209, 585.6], [.25, 576.6], [.292, 569.6], [.334, 566], [.375, 564.3], [.459, 561.8], [.584, 559.7], [.751, 557.6], [.876, 556], [1.3, 553]]);
+const Y1 = mono([[.06, 1262], [.209, 1116], [.25, 1066.5], [.292, 1033.5], [.334, 1012.5], [.375, 1006.5], [.417, 1009.5], [.459, 1018], [.5, 1026], [.542, 1033], [.584, 1036],
+  [.626, 1033.5], [.667, 1029], [.709, 1022.5], [.751, 1017], [.792, 1016], [.834, 1017], [.876, 1020], [1.0, 1024], [1.15, 1022], [1.3, 1019]]);
+const R1 = mono([[.06, -7.6], [.209, -3.53], [.25, -2.14], [.292, -1.37], [.334, -.85], [.375, -.41], [.417, -.1], [.459, .1], [.5, .26], [.542, .41], [.584, .57],
+  [.626, .67], [.667, .79], [.709, .84], [.751, .88], [.792, .94], [.834, .98], [.876, 1.01], [1.3, 1.22]]);
+const S1 = mono([[.06, 1.16], [.209, 1.1], [.292, 1.083], [.375, 1.068], [.459, 1.042], [.5, 1.024], [.542, 1.013], [.584, 1.0], [.626, .989], [.667, .98], [.709, .969],
+  [.751, .961], [.792, .954], [.834, .947], [.876, .943], [1.0, .933], [1.3, .916]]);
+const B1 = mono([[0, 20], [.12, 15], [.2, 5], [.26, 1], [.31, 0]]);
+const G1 = mono([[0, 1.9], [.2, 1.65], [.3, 1.3], [.46, 1.0]]);
+/* headline 2: "e o" at 1.33, "cliente" drops in white-hot at 1.37 and cools to the accent; it grows with the push */
+const S2 = mono([[1.55, 1], [2.135, 1.22]], { s0: 0, s1: 'lin' });
+const Y2 = mono([[1.37, 0], [1.55, -6], [1.75, -46], [2.0, -31], [2.135, -24]]);
+const R2 = mono([[1.37, .3], [2.135, 1.6]]);
+const A2X = 563, A2Y = 1023;
+
+/* =====================================================================
+   A3  measured: the card grows out of the small word at the end of A (width .29 W at 2.127 s), whips to the
+   centre through the flash, keeps growing (.43 .56 .64 .72 .80 .86 .91 .95 of its full size at 2.17-2.46 s),
+   the big word slams in from the right at 2.40-2.50 s, then the card drifts left and shrinks into the white-out
+   ===================================================================== */
+const CW = 950;
+const SC3 = mono([[2.12, .31], [2.135, .335], [2.169, .43], [2.21, .557], [2.252, .636], [2.294, .72], [2.336, .795], [2.377, .864], [2.419, .91], [2.461, .955], [2.544, 1.0],
+  [2.75, .995], [3.0, .86], [3.126, .80], [3.30, .72]], { s0: 'lin', s1: 'lin', x1: true });
+const X7 = mono([[2.395, 315], [2.417, 198], [2.459, 65], [2.50, 9], [2.56, 0]], { s0: 'lin' });
+
+/* ---------- build ---------- */
+const ring = $('#ringA'), tiles = [];
+for (let i = 0; i < NT; i++) {
+  const e = document.createElement('div'); e.className = 'tile';
+  e.innerHTML = markSVG('var(--icon)', FLAT ? '#1e0b5c' : 'none');
+  ring.appendChild(e); tiles.push(e);
+}
+const grid = $('#gridB'), gcells = [];
+{
+  // the order the waiting chats light up in, as in the reference (top corners first, the rest scattered)
+  const ORDER = [[-1, -2, 3.44], [1, -2, 3.46], [0, 1, 3.47], [-1, 0, 3.51], [-1, -1, 3.58], [1, -1, 3.70], [0, 2, 3.75], [-1, 1, 3.80], [0, -2, 3.84], [0, -1, 3.88], [1, 0, 3.92], [1, 1, 3.95], [-1, 2, 3.97], [1, 2, 3.99]];
+  for (const [c, r, t0] of ORDER) {
+    const e = document.createElement('div'); e.className = 'gt';
+    e.style.left = (c * 360) + 'px'; e.style.top = (r * 360) + 'px';
+    e.innerHTML = markSVG('var(--gfIcon)', 'none'); grid.appendChild(e);
+    gcells.push({ e, t0 });
+  }
+}
+let L = null;   // layout, measured once the fonts are in
+function fitFont(el, target, base) { el.style.fontSize = base + 'px'; const w = el.getBoundingClientRect().width; return base * target / w; }
+function eoScreen(t) {
+  const s = S2(t), r = R2(t) * Math.PI / 180, dx = L.eo.x * s, dy = L.eo.y * s;
+  return { x: A2X + dx * Math.cos(r) - dy * Math.sin(r), y: A2Y + Y2(t) + dx * Math.sin(r) + dy * Math.cos(r) };
+}
+function layout() {
+  const a1 = $('#a1'), a2 = $('#a2'), a3 = $('#a3'), a4 = $('#a4'), a5 = $('#a5'), a6 = $('#a6'), a7 = $('#a7');
+  const fBig = fitFont(a3, 686, 200), fSm = fitFont(a2, 505, 100);
+  a3.style.fontSize = fBig + 'px'; a1.style.fontSize = a2.style.fontSize = a4.style.fontSize = fSm + 'px';
+  a5.style.fontSize = fitFont(a5, 640, 200) + 'px';
+  a1.style.marginLeft = (fSm * .03) + 'px'; a3.style.marginTop = (-fBig * .02) + 'px'; a5.style.marginTop = (-fSm * .05) + 'px';
+  // card text: the big word block is fitted so its widest line ("lugar.") is 560 px
+  a7.style.fontSize = '200px'; const f7 = 200 * 560 / a7.getBoundingClientRect().width; a7.style.fontSize = f7 + 'px';
+  const r3 = a3.getBoundingClientRect(), b1 = $('#txtA1').getBoundingClientRect(), r5 = a5.getBoundingClientRect(), r4 = a4.getBoundingClientRect(), b2 = $('#txtA2').getBoundingClientRect();
+  // anchors: the middle of the big word's lowercase body (~58% down its line box)
+  L = { ax1: r3.left - b1.left + r3.width / 2, ay1: r3.top - b1.top + r3.height * .58, ax2: r5.left - b2.left + r5.width / 2, ay2: r5.top - b2.top + r5.height * .58 };
+  L.eo = { x: r4.left - b2.left + r4.width / 2 - L.ax2, y: r4.top - b2.top + r4.height * .55 - L.ay2 };   // "e o" relative to the anchor
+  const w6 = a6.getBoundingClientRect().width, h7 = a7.getBoundingClientRect().height;
+  L.w6 = w6; L.h7 = h7; L.ch = Math.round(86 + h7 + 48);
+  const c = $('#cardA3'); c.style.width = CW + 'px'; c.style.height = L.ch + 'px'; c.style.left = (-CW / 2) + 'px'; c.style.top = (-L.ch / 2) + 'px';
+  const ca = $('#cardA'); ca.style.width = CW + 'px'; ca.style.height = L.ch + 'px'; ca.style.marginLeft = (-CW / 2) + 'px'; ca.style.marginTop = (-L.ch / 2) + 'px';
+  a6.style.left = (CW - 60 - w6) + 'px'; a6.style.top = '46px';
+  a7.style.top = '78px';
+  // where "e o" sits on screen at the cut (the card grows out of it)
+  const e = eoScreen(2.135); L.eoX = e.x; L.eoY = e.y;
+}
+
+/* ---------- the frame ---------- */
+function set(el, k, v) { if (el.__s === undefined) el.__s = {}; if (el.__s[k] !== v) { el.__s[k] = v; el.style[k] = v; } }
+function show(el, on) { set(el, 'visibility', on ? 'visible' : 'hidden'); }
+const blurF = b => b > .05 ? `blur(${n2(b)}px)` : 'none';
+function wordFx(el, o, blur, sc, extra = '') { set(el, 'opacity', String(n2(o))); set(el, 'filter', blurF(blur)); set(el, 'transform', `${extra} scale(${n3(sc)})`); }
+
+function ringState(t) {
+  const th = thetaRaw(t) + TH0, rho = RHO(t), push = PUSH(t), cx = CX(t), cy = CY(t);
+  const aE = TILT(t), gE = NEAR(t) * Math.PI / 180, aP = tiltP(t), gP = DIRP * Math.PI / 180;
+  const vx = aE * Math.cos(gE) + aP * Math.cos(gP), vy = aE * Math.sin(gE) + aP * Math.sin(gP), vm = Math.hypot(vx, vy);
+  const al = vm * Math.PI / 180, nx = vm > 1e-6 ? vx / vm : 1, ny = vm > 1e-6 ? vy / vm : 0;
+  const ca = Math.cos(al), sa = Math.sin(al), out = [];
+  for (let i = 0; i < NT; i++) {
+    const ph = (th + i * 45) * Math.PI / 180, ux = rho * Math.cos(ph), uy = rho * Math.sin(ph);
+    const dn = ux * nx + uy * ny;                           // distance along the tilt direction
+    const x3 = ux - (1 - ca) * dn * nx, y3 = uy - (1 - ca) * dn * ny, z3 = dn * sa;
+    const s = 1 / Math.max(.12, 1 / push - z3 / P);
+    out.push({ i, x: cx + x3 * s, y: cy + y3 * s, s, z: z3 });
+  }
+  return out;
+}
+
+function frameA(t) {
+  // the opening exposure (blurred, a touch close) develops in the first 0.3 s; the cut into A3 is a blur whip
+  const camBlur = mono([[0, 16], [.1, 12], [.2, 2.5], [.3, 0]])(t) + mono([[2.02, 0], [2.135, 5]], { s0: 0 })(t);
+  set($('#camA'), 'filter', blurF(camBlur));
+  set($('#camA'), 'transform', `scale(${n3(mono([[0, 1.07], [.3, 1]])(t))})`);
+  set($('#lightA'), 'opacity', String(n2(mono([[0, 1], [.3, .62], [.8, .3], [1.5, .26], [2.135, .55]])(t))));
+  set($('#floodA'), 'opacity', String(n2(mono([[1.7, 0], [2.135, 1]], { s1: 'lin' })(t))));
+
+  // ring
+  const push = PUSH(t), f0 = FOCUS(t), st = ringState(t);
+  // blur that bridges the gap between two render samples (window.__sampleRate is set by the long-exposure renderer; 0 for stills)
+  const SRt = window.__sampleRate || 0, dt = 1 / 960, sP = SRt ? ringState(t - dt) : null, sN = SRt ? ringState(t + dt) : null;
+  st.forEach(q => {
+    if (!SRt) { q.vb = 0; return; }
+    const a = sP[q.i], b = sN[q.i], v = Math.hypot(b.x - a.x, b.y - a.y) / (2 * dt) + Math.abs(b.s - a.s) / (2 * dt) * 109;
+    q.vb = clamp(.55 * v / SRt, 0, 14);
+  });
+  st.sort((a, b) => a.z - b.z);
+  st.forEach((q, k) => {
+    const e = tiles[q.i];
+    const lr = Math.log(q.s / f0), dof = Math.hypot(clamp((lr > 0 ? 11 * lr : -27 * lr) + 6 * (push - 1) - .4, 0, 36), q.vb);
+    const br = FLAT ? 1 : clamp(.8 + .34 * (q.s - .82), .72, 1.0);
+    set(e, 'transform', `translate(${n2(q.x)}px,${n2(q.y)}px) scale(${n3(q.s)})`);
+    set(e, 'filter', `blur(${n2(dof)}px) brightness(${n2(br)})`);
+    set(e, 'zIndex', String(k + 1));
+  });
+
+  // headline 1
+  set($('#txtA1'), 'transform', `translate(${n2(X1(t) - L.ax1)}px,${n2(Y1(t) - L.ay1)}px) rotate(${n2(R1(t))}deg) scale(${n3(S1(t))})`);
+  set($('#txtA1'), 'transformOrigin', `${n2(L.ax1)}px ${n2(L.ay1)}px`);
+  set($('#txtA1'), 'zIndex', '20');
+  const b1 = B1(t), g1 = G1(t);
+  // exits, measured: the big word dims first (.92-1.10), then the second line, then the first (gone by 1.24)
+  const ex = (t0, t1) => { const u = seg(t, t0, t1); return { o: 1 - pIn(1.6)(u), b: 7 * pIn(1.4)(u), s: 1 - .045 * sm(u), on: u < 1 }; };
+  const e3 = ex(.92, 1.10), e2 = ex(1.06, 1.18), e1 = ex(1.12, 1.24);
+  [[$('#a1'), e1], [$('#a2'), e2], [$('#a3'), e3]].forEach(([el, e]) => { show(el, e.on); wordFx(el, e.o, b1 + e.b, e.s); });
+  set($('#a3'), 'textShadow', glow(PAL.gA, PAL.gB, g1));
+  set($('#a1'), 'textShadow', FLAT ? 'none' : glow(PAL.gA, PAL.gB, .35 * g1));
+  set($('#a2'), 'textShadow', FLAT ? 'none' : glow(PAL.gA, PAL.gB, .35 * g1));
+
+  // headline 2
+  const on2 = t >= 1.33;
+  show($('#txtA2'), on2);
+  if (on2) {
+    set($('#txtA2'), 'transform', `translate(${n2(A2X - L.ax2)}px,${n2(A2Y - L.ay2 + Y2(t))}px) rotate(${n2(R2(t))}deg) scale(${n3(S2(t))})`);
+    set($('#txtA2'), 'transformOrigin', `${n2(L.ax2)}px ${n2(L.ay2)}px`);
+    set($('#txtA2'), 'zIndex', '20');
+    const blurEnd = mono([[1.98, 0], [2.135, 3]], { s0: 0 })(t);
+    // "e o": appears dim, brightens; stays lit at the end (the card grows out of it)
+    wordFx($('#a4'), mono([[1.33, .42], [1.42, 1]])(t), mono([[1.33, 6], [1.4, 0]])(t) + blurEnd * .5, 1);
+    set($('#a4'), 'textShadow', FLAT ? 'none' : glow(PAL.gA, PAL.gB, .3));
+    // "cliente": drops in white-hot, cools to the accent, dims away at the end
+    const u5 = seg(t, 1.37, 1.49), dy = -56 * (1 - xOut(4.2)(u5));
+    show($('#a5'), t >= 1.37);
+    wordFx($('#a5'), mono([[1.37, 0], [1.395, 1]])(t) * mono([[1.96, 1], [2.135, .3]])(t), mono([[1.37, 12], [1.43, 0]])(t) + blurEnd, mono([[1.37, 1.075], [1.49, 1]])(t), `translateY(${n2(dy)}px)`);
+    const hot = 1 - sm(seg(t, 1.39, 1.58));
+    set($('#a5'), 'color', rgb(mixc(PAL.acc, [255, 255, 255], hot)));
+    set($('#a5'), 'textShadow', glow(mixc(PAL.aA, [255, 255, 255], hot * .8), PAL.aB, mono([[1.37, 2.3], [1.62, 1.08]])(t)));
+  }
+  // the card starts to form behind "e o"
+  const uc = seg(t, 2.05, 2.135);
+  show($('#cardA'), uc > 0);
+  if (uc > 0) {
+    const e = eoScreen(t), s = lerp(.2, .335, sm(uc));
+    set($('#cardA'), 'opacity', String(n2(sm(clamp(uc * 1.6)))));
+    set($('#cardA'), 'transform', `translate(${n2(e.x)}px,${n2(e.y + 18)}px) scale(${n3(s)})`);
+    set($('#cardA'), 'zIndex', '19');
+  }
+}
+
+function frameA3(t) {
+  const blur = mono([[2.135, 14], [2.21, 6], [2.29, 1.5], [2.34, 0]])(t) + mono([[3.06, 0], [3.25, 15]], { s0: 0 })(t);
+  set($('#camA3'), 'filter', blurF(blur));
+  set($('#camA3'), 'transform', `scale(${n3(mono([[3.06, 1], [3.25, 1.085]], { s0: 0 })(t))})`);
+  set($('#hitA3'), 'opacity', String(n2(mono([[2.398, 0], [2.417, .62], [2.67, .13], [3.07, 0]])(t))));
+  set($('#desatA3'), 'opacity', String(n2(mono([[2.93, 0], [3.22, .55]])(t))));
+  // card: from where "e o" was to the centre, growing; swings when the word hits; drifts left into the white-out
+  const ux = xOut(5)(seg(t, 2.135, 2.30));
+  const cx = lerp(L.eoX, 540, ux) + mono([[2.544, 0], [3.30, -80]], { s1: 'lin' })(t), cy = lerp(L.eoY + 18, 915, ux);
+  const sc = SC3(t);
+  const ry = mono([[2.12, -58], [2.17, -30], [2.21, -14], [2.26, -7], [2.40, -6], [2.47, 2], [2.57, -4], [3.30, -3]])(t), rx = mono([[2.135, 8], [3.30, 5]])(t);
+  const rz = mono([[2.135, -2.5], [2.40, -1.5], [2.50, 2.6], [3.30, 2]])(t);
+  set($('#cardA3w'), 'transform', `translate(${n2(cx)}px,${n2(cy)}px) rotateY(${n2(ry)}deg) rotateX(${n2(rx)}deg) rotateZ(${n2(rz)}deg) scale(${n3(sc)})`);
+  // "outro lugar." slams in from the right (ref: .29 W off at 2.40 s, .18 W at 2.417, .06 W at 2.459, .008 W at 2.50)
+  const on7 = t >= 2.395;
+  show($('#a7'), on7);
+  if (on7) {
+    const x7 = X7(t), v7 = (X7(t + 1 / 960) - X7(t - 1 / 960)) * 480;     // px/s
+    set($('#a7'), 'transform', `translate(${n2(64 + x7)}px,0px)`);
+    set($('#a7'), 'opacity', String(n2(mono([[2.395, 0], [2.405, 1]])(t))));
+    const hot = 1 - sm(seg(t, 2.417, 2.60));
+    set($('#a7'), 'color', rgb(mixc(PAL.loss, [255, 255, 255], hot)));
+    set($('#a7'), 'textShadow', glow(mixc(PAL.lA, [255, 255, 255], hot), PAL.lB, lerp(1.0, 2.1, hot)));
+    const sx = Math.min(30, Math.abs(v7) * .0036);                       // smear along the slam
+    $('#hbg').setAttribute('stdDeviation', `${n2(sx)} 0`);
+    set($('#a7'), 'filter', sx > .3 ? 'url(#hb)' : 'none');
+  }
+  set($('#a6'), 'opacity', String(n2(mono([[2.135, .8], [2.25, 1]])(t))));
+}
+
+function frameB(t) {
+  const S = mono([[3.25, .29], [3.294, .9], [3.336, 1.15], [3.378, 1.27], [3.42, 1.29], [3.461, 1.2], [3.503, 1.08], [3.545, .96], [3.586, .9], [3.628, .865], [3.67, .848], [3.712, .835], [3.753, .825], [4.0, .80]], { s1: 'lin', x1: true })(t);
+  set($('#worldB'), 'transform', `translate(540px,845px) scale(${n3(S)})`);
+  set($('#camB'), 'filter', blurF(mono([[3.25, 16], [3.34, 5], [3.40, 0]])(t)));
+  gcells.forEach(c => {
+    const u = seg(t, c.t0, c.t0 + .22);
+    set(c.e, 'opacity', String(n2(.8 * sm(u))));
+    set(c.e, 'transform', `scale(${n3(.94 + .06 * xOut(4)(u))})`);
+  });
+  // the label rises from the front of the lens, smeared, and settles under the app tile (not scaled by the camera)
+  const py = mono([[3.262, 1640], [3.294, 1574], [3.336, 1380], [3.378, 1362], [3.5, 1352], [4.0, 1334]], { s1: 'lin' })(t);
+  const ps = mono([[3.262, 1.9], [3.294, 1.55], [3.336, 1.06], [3.42, 1.0]])(t), pb = mono([[3.262, 18], [3.294, 12], [3.336, 4], [3.40, 0]])(t);
+  const pill = $('#pb'), word = t < 3.73 ? 'enquanto' : 'você responde';
+  if (pill.textContent !== word) pill.textContent = word;
+  set($('#pillB'), 'transform', `translate(0px,${n2(py)}px) scale(${n3(ps)})`);
+  set(pill, 'transform', 'translate(-50%,-50%)');
+  set(pill, 'filter', blurF(pb));
+  set(pill, 'opacity', String(n2(mono([[3.262, 0], [3.285, 1]])(t))));
+}
+
+function render(t) {
+  t = clamp(t, 0, DUR);
+  const inA = t < 2.145, inA3 = t >= 2.145 && t < 3.25, inB = t >= 3.25;
+  show($('#sA'), inA); show($('#sA3'), inA3); show($('#sB'), inB);
+  if (inA) frameA(t);
+  if (inA3) frameA3(t);
+  if (inB) frameB(t);
+  // light leaks over the cuts: the scene shows through inverted (dark type on a pale flash, as in the reference), tinted by the theme leak
+  const lk = mono([[0, 0], [.03, .97], [.105, .97], [.165, .5], [.21, 0]])(t) + mono([[2.12, 0], [2.15, .97], [2.225, .97], [2.275, .45], [2.32, 0]])(t);
+  set($('#leakInv'), 'opacity', String(n2(lk)));
+  set($('#leak'), 'opacity', String(n2(lk * (.30 - .14 * clamp((.97 - lk) / .5)))));
+  set($('#white'), 'opacity', String(n2(mono([[3.06, 0], [3.1, .2], [3.24, .97], [3.25, .97], [3.34, 0]])(t))));
+}
+
+window.__duration = DUR;
+window.__seek = t => { render(t); };
+window.__ready = document.fonts.ready.then(() => { layout(); render(0); });
+</script>
+</body>
+</html>

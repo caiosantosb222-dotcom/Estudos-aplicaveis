@@ -1,0 +1,74 @@
+/* ======== THEMES. One accent with one meaning: --acc = "answered" (the good outcome). --loss only for the lost client. ======== */
+/* v1 COBALTO: mono blue world, white monoline (the logo's own drawing), light = answered, coral = lost */
+:root[data-theme="v1"]{
+  --fd:"Inter Display","Inter",sans-serif; --fwd:800; --lsd:-0.035em; --fsd:100%; --k:1; --ita:normal;
+  --ft:"Inter",sans-serif; --fwt:600;
+  --gD:radial-gradient(1100px 900px at 88% -4%, rgba(132,160,255,.62), rgba(132,160,255,0) 70%),radial-gradient(900px 800px at -8% 104%, rgba(16,32,190,.55), rgba(16,32,190,0) 70%),linear-gradient(170deg,#2f48f2 0%,#2337d8 52%,#1b2ab4 100%);
+  --gL:radial-gradient(1100px 1300px at 50% 45%, #ffffff 0%, #eef1ff 62%, #dbe1ff 100%);
+  --gLoss:radial-gradient(900px 700px at 50% 16%, rgba(255,107,94,.42), rgba(255,107,94,0) 70%),linear-gradient(180deg,#2b2f8c 0%,#1f2373 55%,#171a5e 100%);
+  --gFlood:radial-gradient(520px 520px at 20% 30%, rgba(255,107,94,.8), rgba(255,107,94,0) 70%),radial-gradient(620px 620px at 85% 70%, rgba(240,80,72,.85), rgba(240,80,72,0) 70%),radial-gradient(1400px 1400px at 50% 50%, #c8434a, #8e2a3c);
+  --gHit:radial-gradient(1000px 1000px at 50% 50%, rgba(255,226,222,.92), rgba(255,160,150,.45) 55%, rgba(255,120,110,.16) 100%);
+  --gDesat:linear-gradient(180deg,#8d93b8,#3d416e);
+  --onD:#ffffff; --onD2:#c7d1ff; --onL:#0b1550; --onL2:rgba(11,21,80,.58);
+  --acc:#ffffff; --accRGB:150,196,255; --accL:#2f45ff; --loss:#ff6b5e; --lossRGB:255,107,94; --lossGlow:0 0 22px rgba(255,107,94,.8),0 0 70px rgba(255,107,94,.45);
+  --glow:0 0 18px rgba(150,196,255,.95),0 0 54px rgba(120,170,255,.6); --wglow:0 0 16px rgba(255,255,255,.5),0 0 48px rgba(190,210,255,.3);
+  --leak:radial-gradient(900px 1100px at 32% 38%, #ffffff 0%, #eef2ff 30%, #b9c6ff 62%, #7d93ff 100%);
+  --gray:radial-gradient(1000px 1300px at 50% 50%, rgba(126,140,222,.88), rgba(66,82,182,.94));
+  --white:#f4f6ff; --vign:rgba(10,16,96,.30); --main:#2337d8;
+  --tileStroke:#ffffff; --tileFill:rgba(255,255,255,.10); --tileFx:drop-shadow(0 0 14px rgba(190,215,255,.65));
+  --cardFill:rgba(255,255,255,.12); --cardStroke:rgba(255,255,255,.62); --cardSw:6; --cardFx:drop-shadow(0 34px 60px rgba(8,16,110,.42));
+  --dFill:#ffffff; --dStroke:#2f45ff; --dFx:drop-shadow(0 0 40px rgba(80,110,255,.45)) drop-shadow(0 30px 60px rgba(20,40,160,.18));
+  --markStroke:#ffffff; --markFx:drop-shadow(0 0 18px rgba(190,215,255,.9)) drop-shadow(0 0 60px rgba(120,160,255,.55));
+  --pillBg:#0b1550; --pillInk:#ffffff; --chipBg:#ffffff; --chipInk:#1b2ab4; --gtBg:linear-gradient(165deg,#e6eaff,#cfd7ff); --app:linear-gradient(160deg,#5b73ff 0%,#2f45ff 55%,#1b2ab4 100%);
+  --person1:#ffffff; --person2:#c7d1ff; --bar:linear-gradient(180deg,#ffffff 0%,#dbe3ff 50%,#9fb2ff 100%); --barFx:0 0 70px rgba(190,210,255,.55);
+  --dot:#dbe4ff; --dotGlow:rgba(190,210,255,.8); --ring:#ffffff; --chk:#ffffff; --chkInk:#2337d8;
+}
+/* v2 POR DO SOL: warm sunset glass, serif voice; warmth = answered, cold slate = the client you lost */
+:root[data-theme="v2"]{
+  --fd:"Instrument Serif",serif; --fwd:400; --lsd:-0.012em; --fsd:100%; --k:1.14; --ita:italic;
+  --ft:"Inter",sans-serif; --fwt:500;
+  --gD:radial-gradient(1200px 900px at 82% -6%, rgba(255,152,72,.80), rgba(255,152,72,0) 70%),radial-gradient(1000px 900px at -4% 106%, rgba(236,72,120,.62), rgba(236,72,120,0) 70%),linear-gradient(175deg,#93306f 0%,#6a2163 52%,#4a1a55 100%);
+  --gL:radial-gradient(1100px 1300px at 50% 40%, #fff8ef 0%, #ffe9d6 60%, #ffd2b4 100%);
+  --gLoss:radial-gradient(900px 700px at 50% 14%, rgba(206,222,245,.30), rgba(206,222,245,0) 70%),linear-gradient(180deg,#5b6780 0%,#424c63 55%,#323a4f 100%);
+  --gFlood:radial-gradient(520px 520px at 20% 30%, rgba(170,190,220,.75), rgba(170,190,220,0) 70%),radial-gradient(620px 620px at 85% 70%, rgba(120,140,175,.85), rgba(120,140,175,0) 70%),radial-gradient(1400px 1400px at 50% 50%, #5d6a84, #3b4459);
+  --gHit:radial-gradient(1000px 1000px at 50% 50%, rgba(240,246,255,.92), rgba(196,212,236,.45) 55%, rgba(160,180,210,.16) 100%);
+  --gDesat:linear-gradient(180deg,#9aa0ac,#4a4f5c);
+  --onD:#fff4e8; --onD2:rgba(255,226,200,.78); --onL:#3b1236; --onL2:rgba(59,18,54,.6);
+  --acc:#ffc96e; --accRGB:255,190,92; --accL:#d43d6a; --loss:#d5e2f3; --lossRGB:200,218,242; --lossGlow:0 0 22px rgba(200,218,242,.75),0 0 70px rgba(170,195,230,.4);
+  --glow:0 0 18px rgba(255,190,92,.9),0 0 54px rgba(255,150,70,.55); --wglow:0 0 16px rgba(255,230,200,.5),0 0 48px rgba(255,170,120,.3);
+  --leak:radial-gradient(900px 1100px at 32% 38%, #fffaf0 0%, #ffe6c6 30%, #ffb47c 62%, #f0739a 100%);
+  --gray:radial-gradient(1000px 1300px at 50% 50%, rgba(206,138,140,.88), rgba(128,62,96,.94));
+  --white:#fff3e6; --vign:rgba(70,12,52,.34); --main:#6a2163;
+  --tileStroke:#ffc96e; --tileFill:rgba(255,201,110,.10); --tileFx:drop-shadow(0 0 12px rgba(255,190,92,.85)) drop-shadow(0 0 34px rgba(255,140,70,.45));
+  --cardFill:rgba(255,236,220,.13); --cardStroke:rgba(255,214,170,.66); --cardSw:4; --cardFx:drop-shadow(0 0 30px rgba(255,170,100,.25)) drop-shadow(0 34px 60px rgba(60,10,50,.40));
+  --dFill:#fffaf3; --dStroke:#e8622c; --dFx:drop-shadow(0 0 44px rgba(255,140,70,.45)) drop-shadow(0 30px 60px rgba(120,30,60,.16));
+  --markStroke:#ffc96e; --markFx:drop-shadow(0 0 16px rgba(255,190,92,.95)) drop-shadow(0 0 64px rgba(255,130,70,.6));
+  --pillBg:#3b1236; --pillInk:#ffc96e; --chipBg:#ffffff; --chipInk:#8a2c5a; --gtBg:linear-gradient(165deg,#ffe3cc,#ffcfb0); --app:linear-gradient(160deg,#ffb15a 0%,#f06a4a 55%,#d43d6a 100%);
+  --person1:#fff4e8; --person2:#ffd6b8; --bar:linear-gradient(180deg,#ffe2a8 0%,#ffb35e 50%,#f06a4a 100%); --barFx:0 0 70px rgba(255,170,90,.55);
+  --dot:#ffd9a6; --dotGlow:rgba(255,180,100,.85); --ring:#ffc96e; --chk:#ffc96e; --chkInk:#5e1d5f;
+}
+/* v3 LILAS POP: flat graphic violet, solid shapes with a thick ink line and hard shadows (no glow), yellow = answered, red = lost */
+:root[data-theme="v3"]{
+  --fd:"Bricolage Grotesque","Inter",sans-serif; --fwd:800; --lsd:-0.03em; --fsd:88%; --k:1.02; --ita:normal;
+  --ft:"Bricolage Grotesque","Inter",sans-serif; --fwt:700;
+  --gD:radial-gradient(1100px 900px at 85% -5%, rgba(150,116,255,.55), rgba(150,116,255,0) 70%),linear-gradient(175deg,#6b3dff 0%,#5b2ff0 50%,#4b23d8 100%);
+  --gL:radial-gradient(1100px 1300px at 50% 45%, #f8f4ff 0%, #ede5ff 60%, #ddd0ff 100%);
+  --gLoss:radial-gradient(900px 700px at 50% 14%, rgba(255,170,150,.35), rgba(255,170,150,0) 70%),linear-gradient(180deg,#ff4d3f 0%,#e9342c 60%,#d02626 100%);
+  --gFlood:radial-gradient(520px 520px at 20% 30%, rgba(255,90,70,.85), rgba(255,90,70,0) 70%),radial-gradient(620px 620px at 85% 70%, rgba(230,40,40,.9), rgba(230,40,40,0) 70%),radial-gradient(1400px 1400px at 50% 50%, #ef3a30, #c92424);
+  --gHit:radial-gradient(1000px 1000px at 50% 50%, rgba(255,246,214,.95), rgba(255,225,74,.5) 55%, rgba(255,200,60,.18) 100%);
+  --gDesat:linear-gradient(180deg,#a99ccf,#5a4f86);
+  --onD:#ffffff; --onD2:rgba(255,255,255,.78); --onL:#1e0b5c; --onL2:rgba(30,11,92,.6);
+  --acc:#ffe14a; --accRGB:255,225,74; --accL:#5b2ff0; --loss:#ff4d3f; --lossRGB:255,77,63; --lossGlow:7px 7px 0 #1e0b5c;
+  --glow:6px 6px 0 #1e0b5c,0 0 0 rgba(0,0,0,0); --wglow:5px 5px 0 rgba(30,11,92,.9),0 0 0 rgba(0,0,0,0);
+  --leak:radial-gradient(900px 1100px at 32% 38%, #fffbe0 0%, #fff0a0 30%, #ffe14a 62%, #ff9ccc 100%);
+  --gray:radial-gradient(1000px 1300px at 50% 50%, #c3b4ff, #9a84ff);
+  --white:#f4efff; --vign:rgba(30,11,92,.22); --main:#5b2ff0;
+  --tileStroke:#1e0b5c; --tileFill:#ffe14a; --tileFx:drop-shadow(8px 8px 0 #1e0b5c); --dim0:.9; --dim1:.1;
+  --cardFill:#1e0b5c; --cardStroke:#ffe14a; --cardSw:7; --cardFx:drop-shadow(14px 14px 0 rgba(20,6,64,.85));
+  --dFill:#ffffff; --dStroke:#1e0b5c; --dFx:drop-shadow(14px 14px 0 #1e0b5c);
+  --markStroke:#ffe14a; --markFx:drop-shadow(12px 12px 0 #1e0b5c);
+  --pillBg:#1e0b5c; --pillInk:#ffe14a; --chipBg:#ffffff; --chipInk:#1e0b5c; --gtBg:#ffe14a; --app:linear-gradient(160deg,#ffe14a 0%,#ffd21f 100%);
+  --person1:#ffe14a; --person2:#ffffff; --bar:linear-gradient(180deg,#ffe14a 0%,#ffd21f 100%); --barFx:12px 12px 0 #1e0b5c;
+  --dot:#ffe14a; --dotGlow:rgba(255,225,74,0); --ring:#ffe14a; --chk:#ffe14a; --chkInk:#1e0b5c;
+}
+

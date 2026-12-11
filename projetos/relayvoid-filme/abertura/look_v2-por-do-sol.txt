@@ -1,0 +1,25 @@
+file        abertura_v2-por-do-sol_30fps.mp4
+duration    4.00s   fps 30.000   size 1080x1920   codec h264   frames 120
+cuts        2 detected (scene>=0.30 | scene>=0.12+structure | pixel spike): 0.20, 2.17
+shot length mean 1.33s over 3 shots
+            min 0.20s  max 1.97s
+still       no frozen stretch >= 0.6s
+static-ish  none (every frame changes by >= 0.35/255)
+final shot  2.17-4.00s (1.83s)   end hold ~ 0.00 s (picture unchanged for the last 0 frames)
+audio       aac 48000 Hz ch 2   integrated -11.1 LUFS   LRA 1.6 LU   true peak -1.4 dBFS
+files       look/v2-por-do-sol/sheet.jpg  cuts.txt  still.txt  mid.jpg  strips.jpg
+
+AUDIO
+  loudness   integrated -11.1 LUFS   LRA 1.6 LU   true peak -1.4 dBFS
+  audible    0.00-4.00 s of 4.00 s (100 %)   lead silence 0.00 s   tail silence 0.00 s
+  onsets     9 sound onsets (>= 8 dB jump): 0.09, 0.25, 0.50, 0.88, 1.37, 1.66, 2.06, 2.22, 2.39
+  cut sync   2 of 2 cuts land within +-80 ms of a sound onset (100 %; pros ~35 %; chance level with 9 onsets in 4 s is ~36 %)
+  FLAG       integrated -11.1 LUFS is far from the -14 LUFS delivery target
+GATES
+  G0 render exists              PASS  duration 4.00 s matches --expect 4.00 s; audio stream present
+  G2 no empty frame             PASS  no run of > 3 flat frames; 1 short dip(s) ignored: 3.23s
+  G3 end card hold, CTA share   FAIL  end hold 0.00 s: ends mid-motion (NOTE: fine when intended); final shot 1.83 s = 46 % of the film (> 25 %)
+  G1 proof readable / G4 one hero per frame: by eye on the sheet.   G5 no page chrome: node lint.mjs index.html
+MOTION
+  mean frame-to-frame luma change 8.4/255 (human-made films: median 6.8, IQR 4.4-9.8): inside the human band
+  question: is the motion spent where the story needs it, or spread evenly?

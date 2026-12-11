@@ -1,0 +1,325 @@
+[
+ {
+  "i": 1,
+  "text": "Você respondeu tarde,",
+  "start": 0.046,
+  "end": 1.28,
+  "raw_start": 0,
+  "raw_end": 1.28,
+  "words": [
+   "Você",
+   "respondeu",
+   "tarde,"
+  ]
+ },
+ {
+  "i": 2,
+  "text": "e o cliente",
+  "start": 1.44,
+  "end": 1.954,
+  "raw_start": 1.44,
+  "raw_end": 1.954,
+  "words": [
+   "e",
+   "o",
+   "cliente"
+  ]
+ },
+ {
+  "i": 3,
+  "text": "comprou em outro lugar.",
+  "start": 2,
+  "end": 3.336,
+  "raw_start": 2,
+  "raw_end": 3.44,
+  "words": [
+   "comprou",
+   "em",
+   "outro",
+   "lugar."
+  ]
+ },
+ {
+  "i": 4,
+  "text": "Enquanto você responde as mesmas perguntas,",
+  "start": 3.668,
+  "end": 6.04,
+  "raw_start": 3.6,
+  "raw_end": 6.04,
+  "words": [
+   "Enquanto",
+   "você",
+   "responde",
+   "as",
+   "mesmas",
+   "perguntas,"
+  ]
+ },
+ {
+  "i": 5,
+  "text": "tem cliente indo embora.",
+  "start": 6.08,
+  "end": 7.387,
+  "raw_start": 6.08,
+  "raw_end": 7.44,
+  "words": [
+   "tem",
+   "cliente",
+   "indo",
+   "embora."
+  ]
+ },
+ {
+  "i": 6,
+  "text": "E o que resolve?",
+  "start": 7.669,
+  "end": 8.52,
+  "raw_start": 7.6,
+  "raw_end": 8.6,
+  "words": [
+   "E",
+   "o",
+   "que",
+   "resolve?"
+  ]
+ },
+ {
+  "i": 7,
+  "text": "Um assistente que responde por você",
+  "start": 8.749,
+  "end": 10.72,
+  "raw_start": 8.72,
+  "raw_end": 10.72,
+  "words": [
+   "Um",
+   "assistente",
+   "que",
+   "responde",
+   "por",
+   "você"
+  ]
+ },
+ {
+  "i": 8,
+  "text": "no WhatsApp do seu negócio.",
+  "start": 10.76,
+  "end": 12.211,
+  "raw_start": 10.76,
+  "raw_end": 12.28,
+  "words": [
+   "no",
+   "WhatsApp",
+   "do",
+   "seu",
+   "negócio."
+  ]
+ },
+ {
+  "i": 9,
+  "text": "Responde na hora,",
+  "start": 12.4,
+  "end": 13.44,
+  "raw_start": 12.4,
+  "raw_end": 13.44,
+  "words": [
+   "Responde",
+   "na",
+   "hora,"
+  ]
+ },
+ {
+  "i": 10,
+  "text": "entende o cliente,",
+  "start": 13.56,
+  "end": 14.72,
+  "raw_start": 13.56,
+  "raw_end": 14.72,
+  "words": [
+   "entende",
+   "o",
+   "cliente,"
+  ]
+ },
+ {
+  "i": 11,
+  "text": "passa preço e horário,",
+  "start": 14.84,
+  "end": 16.16,
+  "raw_start": 14.84,
+  "raw_end": 16.16,
+  "words": [
+   "passa",
+   "preço",
+   "e",
+   "horário,"
+  ]
+ },
+ {
+  "i": 12,
+  "text": "não inventa",
+  "start": 16.24,
+  "end": 16.96,
+  "raw_start": 16.24,
+  "raw_end": 16.96,
+  "words": [
+   "não",
+   "inventa"
+  ]
+ },
+ {
+  "i": 13,
+  "text": "e chama você.",
+  "start": 17.156,
+  "end": 18.026,
+  "raw_start": 17.12,
+  "raw_end": 18.16,
+  "words": [
+   "e",
+   "chama",
+   "você."
+  ]
+ },
+ {
+  "i": 14,
+  "text": "Sozinho,",
+  "start": 18.32,
+  "end": 19.12,
+  "raw_start": 18.32,
+  "raw_end": 19.12,
+  "words": [
+   "Sozinho,"
+  ]
+ },
+ {
+  "i": 15,
+  "text": "vinte e quatro horas por dia,",
+  "start": 19.2,
+  "end": 20.72,
+  "raw_start": 19.2,
+  "raw_end": 20.72,
+  "words": [
+   "vinte",
+   "e",
+   "quatro",
+   "horas",
+   "por",
+   "dia,"
+  ]
+ },
+ {
+  "i": 16,
+  "text": "sem trocar",
+  "start": 20.8,
+  "end": 21.28,
+  "raw_start": 20.8,
+  "raw_end": 21.28,
+  "words": [
+   "sem",
+   "trocar"
+  ]
+ },
+ {
+  "i": 17,
+  "text": "de número.",
+  "start": 21.32,
+  "end": 21.823,
+  "raw_start": 21.32,
+  "raw_end": 21.92,
+  "words": [
+   "de",
+   "número."
+  ]
+ },
+ {
+  "i": 18,
+  "text": "Por noventa e sete reais por mês,",
+  "start": 22,
+  "end": 23.92,
+  "raw_start": 22,
+  "raw_end": 23.92,
+  "words": [
+   "Por",
+   "noventa",
+   "e",
+   "sete",
+   "reais",
+   "por",
+   "mês,"
+  ]
+ },
+ {
+  "i": 19,
+  "text": "e cancela quando quiser.",
+  "start": 23.96,
+  "end": 25.52,
+  "raw_start": 23.96,
+  "raw_end": 25.52,
+  "words": [
+   "e",
+   "cancela",
+   "quando",
+   "quiser."
+  ]
+ },
+ {
+  "i": 20,
+  "text": "Menos cliente esperando,",
+  "start": 25.64,
+  "end": 26.96,
+  "raw_start": 25.64,
+  "raw_end": 26.96,
+  "words": [
+   "Menos",
+   "cliente",
+   "esperando,"
+  ]
+ },
+ {
+  "i": 21,
+  "text": "mais cliente atendido",
+  "start": 27.04,
+  "end": 28.24,
+  "raw_start": 27.04,
+  "raw_end": 28.24,
+  "words": [
+   "mais",
+   "cliente",
+   "atendido"
+  ]
+ },
+ {
+  "i": 22,
+  "text": "e sua equipe atende junto.",
+  "start": 28.32,
+  "end": 29.757,
+  "raw_start": 28.32,
+  "raw_end": 29.92,
+  "words": [
+   "e",
+   "sua",
+   "equipe",
+   "atende",
+   "junto."
+  ]
+ },
+ {
+  "i": 23,
+  "text": "Clique em Saiba mais e teste o primeiro mês grátis.",
+  "start": 30,
+  "end": 32.993,
+  "raw_start": 30,
+  "raw_end": 33.04,
+  "words": [
+   "Clique",
+   "em",
+   "Saiba",
+   "mais",
+   "e",
+   "teste",
+   "o",
+   "primeiro",
+   "mês",
+   "grátis."
+  ]
+ }
+]

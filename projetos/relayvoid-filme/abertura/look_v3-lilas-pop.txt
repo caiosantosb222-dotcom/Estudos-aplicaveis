@@ -1,0 +1,25 @@
+file        abertura_v3-lilas-pop_30fps.mp4
+duration    4.00s   fps 30.000   size 1080x1920   codec h264   frames 120
+cuts        1 detected (scene>=0.30 | scene>=0.12+structure | pixel spike): 0.20
+shot length mean 2.00s over 2 shots
+            min 0.20s  max 3.80s
+still       no frozen stretch >= 0.6s
+static-ish  none (every frame changes by >= 0.35/255)
+final shot  0.20-4.00s (3.80s)   end hold ~ 0.00 s (picture unchanged for the last 0 frames)
+audio       aac 48000 Hz ch 2   integrated -11.1 LUFS   LRA 1.6 LU   true peak -1.4 dBFS
+files       look/v3-lilas-pop/sheet.jpg  cuts.txt  still.txt  mid.jpg  strips.jpg
+
+AUDIO
+  loudness   integrated -11.1 LUFS   LRA 1.6 LU   true peak -1.4 dBFS
+  audible    0.00-4.00 s of 4.00 s (100 %)   lead silence 0.00 s   tail silence 0.00 s
+  onsets     9 sound onsets (>= 8 dB jump): 0.09, 0.25, 0.50, 0.88, 1.37, 1.66, 2.06, 2.22, 2.39
+  cut sync   1 of 1 cuts land within +-80 ms of a sound onset (100 %; pros ~35 %; chance level with 9 onsets in 4 s is ~36 %)
+  FLAG       integrated -11.1 LUFS is far from the -14 LUFS delivery target
+GATES
+  G0 render exists              PASS  duration 4.00 s matches --expect 4.00 s; audio stream present
+  G2 no empty frame             PASS  no run of > 3 flat frames
+  G3 end card hold, CTA share   FAIL  end hold 0.00 s: ends mid-motion (NOTE: fine when intended); final shot 3.80 s = 95 % of the film (> 25 %)
+  G1 proof readable / G4 one hero per frame: by eye on the sheet.   G5 no page chrome: node lint.mjs index.html
+MOTION
+  mean frame-to-frame luma change 13.7/255 (human-made films: median 6.8, IQR 4.4-9.8): above the human band
+  question: is the picture busy enough that the proof frame cannot be read? Which frame is the one to remember?

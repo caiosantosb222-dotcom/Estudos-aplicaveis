@@ -1,0 +1,653 @@
+[
+ {
+  "word": "Você",
+  "start": 0.046,
+  "end": 0.21,
+  "raw_start": 0,
+  "raw_end": 0.21
+ },
+ {
+  "word": "respondeu",
+  "start": 0.24,
+  "end": 0.64,
+  "raw_start": 0.24,
+  "raw_end": 0.64
+ },
+ {
+  "word": "tarde,",
+  "start": 0.72,
+  "end": 1.28,
+  "raw_start": 0.72,
+  "raw_end": 1.28
+ },
+ {
+  "word": "e",
+  "start": 1.44,
+  "end": 1.48,
+  "raw_start": 1.44,
+  "raw_end": 1.48
+ },
+ {
+  "word": "o",
+  "start": 1.52,
+  "end": 1.56,
+  "raw_start": 1.52,
+  "raw_end": 1.56
+ },
+ {
+  "word": "cliente",
+  "start": 1.6,
+  "end": 1.954,
+  "raw_start": 1.6,
+  "raw_end": 1.954
+ },
+ {
+  "word": "comprou",
+  "start": 2,
+  "end": 2.32,
+  "raw_start": 2,
+  "raw_end": 2.32
+ },
+ {
+  "word": "em",
+  "start": 2.4,
+  "end": 2.48,
+  "raw_start": 2.4,
+  "raw_end": 2.48
+ },
+ {
+  "word": "outro",
+  "start": 2.6,
+  "end": 2.8,
+  "raw_start": 2.6,
+  "raw_end": 2.8
+ },
+ {
+  "word": "lugar.",
+  "start": 2.84,
+  "end": 3.336,
+  "raw_start": 2.84,
+  "raw_end": 3.44
+ },
+ {
+  "word": "Enquanto",
+  "start": 3.668,
+  "end": 4,
+  "raw_start": 3.6,
+  "raw_end": 4
+ },
+ {
+  "word": "você",
+  "start": 4.08,
+  "end": 4.24,
+  "raw_start": 4.08,
+  "raw_end": 4.24
+ },
+ {
+  "word": "responde",
+  "start": 4.36,
+  "end": 4.72,
+  "raw_start": 4.36,
+  "raw_end": 4.72
+ },
+ {
+  "word": "as",
+  "start": 4.8,
+  "end": 4.88,
+  "raw_start": 4.8,
+  "raw_end": 4.88
+ },
+ {
+  "word": "mesmas",
+  "start": 4.96,
+  "end": 5.28,
+  "raw_start": 4.96,
+  "raw_end": 5.28
+ },
+ {
+  "word": "perguntas,",
+  "start": 5.36,
+  "end": 6.04,
+  "raw_start": 5.36,
+  "raw_end": 6.04
+ },
+ {
+  "word": "tem",
+  "start": 6.08,
+  "end": 6.24,
+  "raw_start": 6.08,
+  "raw_end": 6.24
+ },
+ {
+  "word": "cliente",
+  "start": 6.44,
+  "end": 6.64,
+  "raw_start": 6.44,
+  "raw_end": 6.64
+ },
+ {
+  "word": "indo",
+  "start": 6.72,
+  "end": 6.8,
+  "raw_start": 6.72,
+  "raw_end": 6.8
+ },
+ {
+  "word": "embora.",
+  "start": 6.88,
+  "end": 7.387,
+  "raw_start": 6.88,
+  "raw_end": 7.44
+ },
+ {
+  "word": "E",
+  "start": 7.669,
+  "end": 7.68,
+  "raw_start": 7.6,
+  "raw_end": 7.68
+ },
+ {
+  "word": "o",
+  "start": 7.72,
+  "end": 7.76,
+  "raw_start": 7.72,
+  "raw_end": 7.76
+ },
+ {
+  "word": "que",
+  "start": 7.84,
+  "end": 7.92,
+  "raw_start": 7.84,
+  "raw_end": 7.92
+ },
+ {
+  "word": "resolve?",
+  "start": 8.2,
+  "end": 8.52,
+  "raw_start": 8.2,
+  "raw_end": 8.6
+ },
+ {
+  "word": "Um",
+  "start": 8.749,
+  "end": 8.8,
+  "raw_start": 8.72,
+  "raw_end": 8.8
+ },
+ {
+  "word": "assistente",
+  "start": 9,
+  "end": 9.52,
+  "raw_start": 9,
+  "raw_end": 9.52
+ },
+ {
+  "word": "que",
+  "start": 9.6,
+  "end": 9.68,
+  "raw_start": 9.6,
+  "raw_end": 9.68
+ },
+ {
+  "word": "responde",
+  "start": 9.8,
+  "end": 10.16,
+  "raw_start": 9.8,
+  "raw_end": 10.16
+ },
+ {
+  "word": "por",
+  "start": 10.24,
+  "end": 10.32,
+  "raw_start": 10.24,
+  "raw_end": 10.32
+ },
+ {
+  "word": "você",
+  "start": 10.36,
+  "end": 10.72,
+  "raw_start": 10.36,
+  "raw_end": 10.72
+ },
+ {
+  "word": "no",
+  "start": 10.76,
+  "end": 10.8,
+  "raw_start": 10.76,
+  "raw_end": 10.8
+ },
+ {
+  "word": "WhatsApp",
+  "start": 10.88,
+  "end": 11.36,
+  "raw_start": 10.88,
+  "raw_end": 11.36
+ },
+ {
+  "word": "do",
+  "start": 11.4,
+  "end": 11.44,
+  "raw_start": 11.4,
+  "raw_end": 11.44
+ },
+ {
+  "word": "seu",
+  "start": 11.52,
+  "end": 11.64,
+  "raw_start": 11.52,
+  "raw_end": 11.64
+ },
+ {
+  "word": "negócio.",
+  "start": 11.68,
+  "end": 12.211,
+  "raw_start": 11.68,
+  "raw_end": 12.28
+ },
+ {
+  "word": "Responde",
+  "start": 12.4,
+  "end": 12.8,
+  "raw_start": 12.4,
+  "raw_end": 12.8
+ },
+ {
+  "word": "na",
+  "start": 12.88,
+  "end": 12.96,
+  "raw_start": 12.88,
+  "raw_end": 12.96
+ },
+ {
+  "word": "hora,",
+  "start": 13.04,
+  "end": 13.44,
+  "raw_start": 13.04,
+  "raw_end": 13.44
+ },
+ {
+  "word": "entende",
+  "start": 13.56,
+  "end": 13.92,
+  "raw_start": 13.56,
+  "raw_end": 13.92
+ },
+ {
+  "word": "o",
+  "start": 13.96,
+  "end": 14,
+  "raw_start": 13.96,
+  "raw_end": 14
+ },
+ {
+  "word": "cliente,",
+  "start": 14.28,
+  "end": 14.72,
+  "raw_start": 14.28,
+  "raw_end": 14.72
+ },
+ {
+  "word": "passa",
+  "start": 14.84,
+  "end": 15.04,
+  "raw_start": 14.84,
+  "raw_end": 15.04
+ },
+ {
+  "word": "preço",
+  "start": 15.12,
+  "end": 15.44,
+  "raw_start": 15.12,
+  "raw_end": 15.44
+ },
+ {
+  "word": "e",
+  "start": 15.48,
+  "end": 15.52,
+  "raw_start": 15.48,
+  "raw_end": 15.52
+ },
+ {
+  "word": "horário,",
+  "start": 15.6,
+  "end": 16.16,
+  "raw_start": 15.6,
+  "raw_end": 16.16
+ },
+ {
+  "word": "não",
+  "start": 16.24,
+  "end": 16.4,
+  "raw_start": 16.24,
+  "raw_end": 16.4
+ },
+ {
+  "word": "inventa",
+  "start": 16.48,
+  "end": 16.96,
+  "raw_start": 16.48,
+  "raw_end": 16.96
+ },
+ {
+  "word": "e",
+  "start": 17.156,
+  "end": 17.2,
+  "raw_start": 17.12,
+  "raw_end": 17.2
+ },
+ {
+  "word": "chama",
+  "start": 17.28,
+  "end": 17.52,
+  "raw_start": 17.28,
+  "raw_end": 17.52
+ },
+ {
+  "word": "você.",
+  "start": 17.6,
+  "end": 18.026,
+  "raw_start": 17.6,
+  "raw_end": 18.16
+ },
+ {
+  "word": "Sozinho,",
+  "start": 18.32,
+  "end": 19.12,
+  "raw_start": 18.32,
+  "raw_end": 19.12
+ },
+ {
+  "word": "vinte",
+  "start": 19.2,
+  "end": 19.36,
+  "raw_start": 19.2,
+  "raw_end": 19.36
+ },
+ {
+  "word": "e",
+  "start": 19.44,
+  "end": 19.52,
+  "raw_start": 19.44,
+  "raw_end": 19.52
+ },
+ {
+  "word": "quatro",
+  "start": 19.56,
+  "end": 19.76,
+  "raw_start": 19.56,
+  "raw_end": 19.76
+ },
+ {
+  "word": "horas",
+  "start": 19.84,
+  "end": 20,
+  "raw_start": 19.84,
+  "raw_end": 20
+ },
+ {
+  "word": "por",
+  "start": 20.08,
+  "end": 20.24,
+  "raw_start": 20.08,
+  "raw_end": 20.24
+ },
+ {
+  "word": "dia,",
+  "start": 20.32,
+  "end": 20.72,
+  "raw_start": 20.32,
+  "raw_end": 20.72
+ },
+ {
+  "word": "sem",
+  "start": 20.8,
+  "end": 20.88,
+  "raw_start": 20.8,
+  "raw_end": 20.88
+ },
+ {
+  "word": "trocar",
+  "start": 20.96,
+  "end": 21.28,
+  "raw_start": 20.96,
+  "raw_end": 21.28
+ },
+ {
+  "word": "de",
+  "start": 21.32,
+  "end": 21.36,
+  "raw_start": 21.32,
+  "raw_end": 21.36
+ },
+ {
+  "word": "número.",
+  "start": 21.44,
+  "end": 21.823,
+  "raw_start": 21.44,
+  "raw_end": 21.92
+ },
+ {
+  "word": "Por",
+  "start": 22,
+  "end": 22.08,
+  "raw_start": 22,
+  "raw_end": 22.08
+ },
+ {
+  "word": "noventa",
+  "start": 22.2,
+  "end": 22.56,
+  "raw_start": 22.2,
+  "raw_end": 22.56
+ },
+ {
+  "word": "e",
+  "start": 22.64,
+  "end": 22.72,
+  "raw_start": 22.64,
+  "raw_end": 22.72
+ },
+ {
+  "word": "sete",
+  "start": 22.8,
+  "end": 22.96,
+  "raw_start": 22.8,
+  "raw_end": 22.96
+ },
+ {
+  "word": "reais",
+  "start": 23.04,
+  "end": 23.28,
+  "raw_start": 23.04,
+  "raw_end": 23.28
+ },
+ {
+  "word": "por",
+  "start": 23.36,
+  "end": 23.44,
+  "raw_start": 23.36,
+  "raw_end": 23.44
+ },
+ {
+  "word": "mês,",
+  "start": 23.52,
+  "end": 23.92,
+  "raw_start": 23.52,
+  "raw_end": 23.92
+ },
+ {
+  "word": "e",
+  "start": 23.96,
+  "end": 24,
+  "raw_start": 23.96,
+  "raw_end": 24
+ },
+ {
+  "word": "cancela",
+  "start": 24.08,
+  "end": 24.56,
+  "raw_start": 24.08,
+  "raw_end": 24.56
+ },
+ {
+  "word": "quando",
+  "start": 24.64,
+  "end": 24.8,
+  "raw_start": 24.64,
+  "raw_end": 24.8
+ },
+ {
+  "word": "quiser.",
+  "start": 24.88,
+  "end": 25.52,
+  "raw_start": 24.88,
+  "raw_end": 25.52
+ },
+ {
+  "word": "Menos",
+  "start": 25.64,
+  "end": 25.84,
+  "raw_start": 25.64,
+  "raw_end": 25.84
+ },
+ {
+  "word": "cliente",
+  "start": 26,
+  "end": 26.16,
+  "raw_start": 26,
+  "raw_end": 26.16
+ },
+ {
+  "word": "esperando,",
+  "start": 26.24,
+  "end": 26.96,
+  "raw_start": 26.24,
+  "raw_end": 26.96
+ },
+ {
+  "word": "mais",
+  "start": 27.04,
+  "end": 27.28,
+  "raw_start": 27.04,
+  "raw_end": 27.28
+ },
+ {
+  "word": "cliente",
+  "start": 27.44,
+  "end": 27.6,
+  "raw_start": 27.44,
+  "raw_end": 27.6
+ },
+ {
+  "word": "atendido",
+  "start": 27.68,
+  "end": 28.24,
+  "raw_start": 27.68,
+  "raw_end": 28.24
+ },
+ {
+  "word": "e",
+  "start": 28.32,
+  "end": 28.4,
+  "raw_start": 28.32,
+  "raw_end": 28.4
+ },
+ {
+  "word": "sua",
+  "start": 28.48,
+  "end": 28.56,
+  "raw_start": 28.48,
+  "raw_end": 28.56
+ },
+ {
+  "word": "equipe",
+  "start": 28.64,
+  "end": 28.88,
+  "raw_start": 28.64,
+  "raw_end": 28.88
+ },
+ {
+  "word": "atende",
+  "start": 28.96,
+  "end": 29.28,
+  "raw_start": 28.96,
+  "raw_end": 29.28
+ },
+ {
+  "word": "junto.",
+  "start": 29.36,
+  "end": 29.757,
+  "raw_start": 29.36,
+  "raw_end": 29.92
+ },
+ {
+  "word": "Clique",
+  "start": 30,
+  "end": 30.16,
+  "raw_start": 30,
+  "raw_end": 30.16
+ },
+ {
+  "word": "em",
+  "start": 30.24,
+  "end": 30.32,
+  "raw_start": 30.24,
+  "raw_end": 30.32
+ },
+ {
+  "word": "Saiba",
+  "start": 30.4,
+  "end": 30.64,
+  "raw_start": 30.4,
+  "raw_end": 30.64
+ },
+ {
+  "word": "mais",
+  "start": 30.72,
+  "end": 31.12,
+  "raw_start": 30.72,
+  "raw_end": 31.12
+ },
+ {
+  "word": "e",
+  "start": 31.173,
+  "end": 31.227,
+  "raw_start": 31.173,
+  "raw_end": 31.227
+ },
+ {
+  "word": "teste",
+  "start": 31.28,
+  "end": 31.52,
+  "raw_start": 31.28,
+  "raw_end": 31.52
+ },
+ {
+  "word": "o",
+  "start": 31.56,
+  "end": 31.6,
+  "raw_start": 31.56,
+  "raw_end": 31.6
+ },
+ {
+  "word": "primeiro",
+  "start": 31.76,
+  "end": 32,
+  "raw_start": 31.76,
+  "raw_end": 32
+ },
+ {
+  "word": "mês",
+  "start": 32.08,
+  "end": 32.24,
+  "raw_start": 32.08,
+  "raw_end": 32.24
+ },
+ {
+  "word": "grátis.",
+  "start": 32.32,
+  "end": 32.993,
+  "raw_start": 32.32,
+  "raw_end": 33.04
+ }
+]

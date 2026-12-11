@@ -1,0 +1,560 @@
+[
+{
+"line": 1,
+"word": "Você",
+"t": 0.06,
+"end": 0.224
+},
+{
+"line": 1,
+"word": "respondeu",
+"t": 0.254,
+"end": 0.654
+},
+{
+"line": 1,
+"word": "tarde,",
+"t": 0.734,
+"end": 1.294
+},
+{
+"line": 2,
+"word": "e",
+"t": 1.4,
+"end": 1.44
+},
+{
+"line": 2,
+"word": "o",
+"t": 1.48,
+"end": 1.52
+},
+{
+"line": 2,
+"word": "cliente",
+"t": 1.56,
+"end": 1.914
+},
+{
+"line": 3,
+"word": "comprou",
+"t": 2.0,
+"end": 2.32
+},
+{
+"line": 3,
+"word": "em",
+"t": 2.4,
+"end": 2.48
+},
+{
+"line": 3,
+"word": "outro",
+"t": 2.6,
+"end": 2.8
+},
+{
+"line": 3,
+"word": "lugar.",
+"t": 2.84,
+"end": 3.336
+},
+{
+"line": 4,
+"word": "Enquanto",
+"t": 3.4,
+"end": 3.732
+},
+{
+"line": 4,
+"word": "você",
+"t": 3.812,
+"end": 3.972
+},
+{
+"line": 4,
+"word": "responde",
+"t": 4.092,
+"end": 4.452
+},
+{
+"line": 4,
+"word": "as",
+"t": 4.532,
+"end": 4.612
+},
+{
+"line": 4,
+"word": "mesmas",
+"t": 4.692,
+"end": 5.012
+},
+{
+"line": 4,
+"word": "perguntas,",
+"t": 5.092,
+"end": 5.772
+},
+{
+"line": 5,
+"word": "tem",
+"t": 5.84,
+"end": 6.0
+},
+{
+"line": 5,
+"word": "cliente",
+"t": 6.2,
+"end": 6.4
+},
+{
+"line": 5,
+"word": "indo",
+"t": 6.48,
+"end": 6.56
+},
+{
+"line": 5,
+"word": "embora.",
+"t": 6.64,
+"end": 7.147
+},
+{
+"line": 6,
+"word": "E",
+"t": 7.66,
+"end": 7.671
+},
+{
+"line": 6,
+"word": "o",
+"t": 7.711,
+"end": 7.751
+},
+{
+"line": 6,
+"word": "que",
+"t": 7.831,
+"end": 7.911
+},
+{
+"line": 6,
+"word": "resolve?",
+"t": 8.191,
+"end": 8.511
+},
+{
+"line": 7,
+"word": "Um",
+"t": 8.7,
+"end": 8.751
+},
+{
+"line": 7,
+"word": "assistente",
+"t": 8.951,
+"end": 9.471
+},
+{
+"line": 7,
+"word": "que",
+"t": 9.551,
+"end": 9.631
+},
+{
+"line": 7,
+"word": "responde",
+"t": 9.751,
+"end": 10.111
+},
+{
+"line": 7,
+"word": "por",
+"t": 10.191,
+"end": 10.271
+},
+{
+"line": 7,
+"word": "você",
+"t": 10.311,
+"end": 10.671
+},
+{
+"line": 8,
+"word": "no",
+"t": 11.4,
+"end": 11.44
+},
+{
+"line": 8,
+"word": "WhatsApp",
+"t": 11.52,
+"end": 12.0
+},
+{
+"line": 8,
+"word": "do",
+"t": 12.04,
+"end": 12.08
+},
+{
+"line": 8,
+"word": "seu",
+"t": 12.16,
+"end": 12.28
+},
+{
+"line": 8,
+"word": "negócio.",
+"t": 12.32,
+"end": 12.851
+},
+{
+"line": 9,
+"word": "Responde",
+"t": 13.12,
+"end": 13.501
+},
+{
+"line": 9,
+"word": "na",
+"t": 13.577,
+"end": 13.653
+},
+{
+"line": 9,
+"word": "hora,",
+"t": 13.73,
+"end": 14.11
+},
+{
+"line": 10,
+"word": "entende",
+"t": 14.2,
+"end": 14.543
+},
+{
+"line": 10,
+"word": "o",
+"t": 14.581,
+"end": 14.619
+},
+{
+"line": 10,
+"word": "cliente,",
+"t": 14.886,
+"end": 15.305
+},
+{
+"line": 11,
+"word": "passa",
+"t": 15.38,
+"end": 15.57
+},
+{
+"line": 11,
+"word": "preço",
+"t": 15.647,
+"end": 15.951
+},
+{
+"line": 11,
+"word": "e",
+"t": 15.99,
+"end": 16.028
+},
+{
+"line": 11,
+"word": "horário,",
+"t": 16.104,
+"end": 16.637
+},
+{
+"line": 12,
+"word": "não",
+"t": 16.74,
+"end": 16.892
+},
+{
+"line": 12,
+"word": "inventa",
+"t": 16.969,
+"end": 17.426
+},
+{
+"line": 13,
+"word": "e",
+"t": 17.52,
+"end": 17.562
+},
+{
+"line": 13,
+"word": "chama",
+"t": 17.638,
+"end": 17.867
+},
+{
+"line": 13,
+"word": "você.",
+"t": 17.943,
+"end": 18.349
+},
+{
+"line": 14,
+"word": "Sozinho,",
+"t": 18.45,
+"end": 19.25
+},
+{
+"line": 15,
+"word": "vinte",
+"t": 19.45,
+"end": 19.61
+},
+{
+"line": 15,
+"word": "e",
+"t": 19.69,
+"end": 19.77
+},
+{
+"line": 15,
+"word": "quatro",
+"t": 19.81,
+"end": 20.01
+},
+{
+"line": 15,
+"word": "horas",
+"t": 20.09,
+"end": 20.25
+},
+{
+"line": 15,
+"word": "por",
+"t": 20.33,
+"end": 20.49
+},
+{
+"line": 15,
+"word": "dia,",
+"t": 20.57,
+"end": 20.97
+},
+{
+"line": 16,
+"word": "sem",
+"t": 21.2,
+"end": 21.28
+},
+{
+"line": 16,
+"word": "trocar",
+"t": 21.36,
+"end": 21.68
+},
+{
+"line": 17,
+"word": "de",
+"t": 22.5,
+"end": 22.54
+},
+{
+"line": 17,
+"word": "número.",
+"t": 22.62,
+"end": 23.003
+},
+{
+"line": 18,
+"word": "Por",
+"t": 23.05,
+"end": 23.13
+},
+{
+"line": 18,
+"word": "noventa",
+"t": 23.25,
+"end": 23.61
+},
+{
+"line": 18,
+"word": "e",
+"t": 23.69,
+"end": 23.77
+},
+{
+"line": 18,
+"word": "sete",
+"t": 23.85,
+"end": 24.01
+},
+{
+"line": 18,
+"word": "reais",
+"t": 24.09,
+"end": 24.33
+},
+{
+"line": 18,
+"word": "por",
+"t": 24.41,
+"end": 24.49
+},
+{
+"line": 18,
+"word": "mês,",
+"t": 24.57,
+"end": 24.97
+},
+{
+"line": 19,
+"word": "e",
+"t": 25.1,
+"end": 25.14
+},
+{
+"line": 19,
+"word": "cancela",
+"t": 25.22,
+"end": 25.7
+},
+{
+"line": 19,
+"word": "quando",
+"t": 25.78,
+"end": 25.94
+},
+{
+"line": 19,
+"word": "quiser.",
+"t": 26.02,
+"end": 26.66
+},
+{
+"line": 20,
+"word": "Menos",
+"t": 26.98,
+"end": 27.165
+},
+{
+"line": 20,
+"word": "cliente",
+"t": 27.313,
+"end": 27.461
+},
+{
+"line": 20,
+"word": "esperando,",
+"t": 27.536,
+"end": 28.202
+},
+{
+"line": 21,
+"word": "mais",
+"t": 28.56,
+"end": 28.782
+},
+{
+"line": 21,
+"word": "cliente",
+"t": 28.93,
+"end": 29.079
+},
+{
+"line": 21,
+"word": "atendido",
+"t": 29.153,
+"end": 29.671
+},
+{
+"line": 22,
+"word": "e",
+"t": 29.72,
+"end": 29.793
+},
+{
+"line": 22,
+"word": "sua",
+"t": 29.865,
+"end": 29.938
+},
+{
+"line": 22,
+"word": "equipe",
+"t": 30.011,
+"end": 30.229
+},
+{
+"line": 22,
+"word": "atende",
+"t": 30.302,
+"end": 30.593
+},
+{
+"line": 22,
+"word": "junto.",
+"t": 30.665,
+"end": 31.026
+},
+{
+"line": 23,
+"word": "Clique",
+"t": 31.12,
+"end": 31.28
+},
+{
+"line": 23,
+"word": "em",
+"t": 31.36,
+"end": 31.44
+},
+{
+"line": 23,
+"word": "Saiba",
+"t": 31.52,
+"end": 31.76
+},
+{
+"line": 23,
+"word": "mais",
+"t": 31.84,
+"end": 32.24
+},
+{
+"line": 23,
+"word": "e",
+"t": 32.293,
+"end": 32.347
+},
+{
+"line": 23,
+"word": "teste",
+"t": 32.4,
+"end": 32.64
+},
+{
+"line": 23,
+"word": "o",
+"t": 32.68,
+"end": 32.72
+},
+{
+"line": 23,
+"word": "primeiro",
+"t": 32.88,
+"end": 33.12
+},
+{
+"line": 23,
+"word": "mês",
+"t": 33.2,
+"end": 33.36
+},
+{
+"line": 23,
+"word": "grátis.",
+"t": 33.44,
+"end": 34.113
+}
+]
