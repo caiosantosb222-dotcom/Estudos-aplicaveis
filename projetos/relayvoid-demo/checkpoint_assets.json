@@ -1,0 +1,61 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "pipeline_type": "animation",
+  "stage": "assets",
+  "status": "completed",
+  "timestamp": "2026-12-11T23:42:34.937526+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "asset_manifest": {
+      "version": "1.0",
+      "total_cost_usd": 0,
+      "assets": [
+        {
+          "id": "vo",
+          "type": "narration",
+          "path": "projects/relayvoid-demo/assets/audio/vo.mp3",
+          "source_tool": "elevenlabs_mcp_v4",
+          "scene_id": "A"
+        },
+        {
+          "id": "music",
+          "type": "music",
+          "path": "projects/relayvoid-demo/assets/audio/music/music.wav",
+          "source_tool": "reuse_approved_film",
+          "scene_id": "A"
+        },
+        {
+          "id": "sfx",
+          "type": "sfx",
+          "path": "projects/relayvoid-demo/assets/audio/sfx",
+          "source_tool": "reuse_approved_film",
+          "scene_id": "B"
+        },
+        {
+          "id": "mix",
+          "type": "audio",
+          "path": "projects/relayvoid-demo/comp/assets/mix.wav",
+          "source_tool": "audio_mixer",
+          "scene_id": "A"
+        },
+        {
+          "id": "font",
+          "type": "font",
+          "path": "projects/relayvoid-demo/comp/assets/InterVariable.woff2",
+          "source_tool": "reuse_approved_film",
+          "scene_id": "A"
+        },
+        {
+          "id": "comp",
+          "type": "animation",
+          "path": "projects/relayvoid-demo/comp/index.html",
+          "source_tool": "hyperframes",
+          "scene_id": "A"
+        }
+      ]
+    }
+  }
+}

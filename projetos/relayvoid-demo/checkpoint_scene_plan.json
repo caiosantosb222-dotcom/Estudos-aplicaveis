@@ -1,0 +1,46 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "pipeline_type": "animation",
+  "stage": "scene_plan",
+  "status": "completed",
+  "timestamp": "2026-12-11T23:42:34.848237+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "scene_plan": {
+      "version": "1.0",
+      "scenes": [
+        {
+          "id": "A",
+          "type": "animation",
+          "description": "Pergunta \"Voc\u00eas entregam no Centro?\" chega grande e encolhe para a conversa; o rob\u00f4 responde na hora (taxa R$ 5).",
+          "start_seconds": 0.0,
+          "end_seconds": 7.64
+        },
+        {
+          "id": "B",
+          "type": "animation",
+          "description": "Fundo claro: \"Tem op\u00e7\u00e3o vegana?\"; o rob\u00f4 diz que n\u00e3o sabe com certeza e chama a equipe (grifos).",
+          "start_seconds": 7.64,
+          "end_seconds": 12.64
+        },
+        {
+          "id": "C",
+          "type": "animation",
+          "description": "\"Quero falar com uma pessoa\": o rob\u00f4 confirma, a etiqueta Rob\u00f4 sai e entra a etiqueta \"humano\".",
+          "start_seconds": 12.64,
+          "end_seconds": 16.44
+        },
+        {
+          "id": "D",
+          "type": "animation",
+          "description": "Marca RelayVoid chega de 3.4x; \"Teste 1 m\u00eas gr\u00e1tis.\", \"Sem cart\u00e3o. Depois, R$ 97 por m\u00eas.\", bot\u00e3o pressionado.",
+          "start_seconds": 16.44,
+          "end_seconds": 19.8
+        }
+      ]
+    }
+  }
+}

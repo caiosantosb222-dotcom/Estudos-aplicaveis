@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1080, height=1920">
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+<style>
+/* Mesmo mundo do filme aprovado: chão azul-marinho com luz cobalto e ciano, cenas claras em azul-gelo,
+   um acento (#6ecdff = atendido), Inter. Falas: as respostas reais do robô na demo do relayvoid.com. */
+@font-face{font-family:"Inter";src:url("assets/InterVariable.woff2") format("woff2");font-weight:100 900;font-display:block}
+:root{
+  --gD:radial-gradient(1200px 1100px at 4% 104%, rgba(52,96,255,.66), rgba(52,96,255,0) 68%),
+       radial-gradient(1000px 900px at 102% -6%, rgba(70,180,255,.24), rgba(70,180,255,0) 70%),
+       linear-gradient(172deg,#13257a 0%,#0e1c5e 46%,#0a1548 100%);
+  --gL:radial-gradient(1100px 1000px at 98% -2%, rgba(105,165,255,.55), rgba(105,165,255,0) 70%),
+       radial-gradient(1100px 1000px at -4% 104%, rgba(120,200,255,.42), rgba(120,200,255,0) 70%),
+       linear-gradient(170deg,#f3f6ff 0%,#e6edff 55%,#d7e2ff 100%);
+  --acc:#6ecdff; --ink:#0b1650; --bot:linear-gradient(160deg,#4a7bff 0%,#2f5bff 50%,#1a33c4 100%);
+}
+*{box-sizing:border-box;margin:0}
+html,body{width:1080px;height:1920px;overflow:hidden;background:#0e1c5e}
+body{font-family:"Inter",sans-serif;font-weight:600;color:#fff}
+.scene{position:absolute;inset:0;overflow:hidden}
+.ov{position:absolute;inset:0;pointer-events:none}
+.cam{position:absolute;inset:0;transform-origin:540px 960px}
+.vign{background:radial-gradient(ellipse 118% 82% at 50% 47%,rgba(0,0,0,0) 40%,rgba(5,10,46,.6) 100%)}
+.light{position:absolute;left:0;top:0;width:1400px;height:1400px;margin:-700px 0 0 -700px;border-radius:50%;
+  background:radial-gradient(closest-side,rgba(60,130,255,.42),rgba(60,130,255,0))}
+/* conversa */
+.head{position:absolute;left:0;top:0;width:1080px;height:236px;padding:96px 64px 0;display:flex;align-items:center;gap:28px;
+  background:linear-gradient(180deg,rgba(8,16,70,.85),rgba(8,16,70,.35));border-bottom:2px solid rgba(170,205,255,.22)}
+.head.l{background:linear-gradient(180deg,rgba(255,255,255,.92),rgba(255,255,255,.55));border-bottom:2px solid rgba(47,91,255,.15)}
+.av{width:104px;height:104px;border-radius:52px;flex:none;display:flex;align-items:center;justify-content:center;
+  background:linear-gradient(160deg,#ffcf6e,#ff9a3c);font-size:52px;font-weight:800;color:#5a2600}
+.hn{font-size:52px;font-weight:700;letter-spacing:-.02em;line-height:1.1}
+.hs{font-size:38px;font-weight:500;opacity:.72;line-height:1.2}
+.stack{position:absolute;left:0;top:0;width:1080px;height:1920px}
+.b{position:absolute;font-size:78px;line-height:92px;letter-spacing:-.022em;padding:34px 46px;border-radius:52px;white-space:pre}
+.in{left:56px;background:#eef3ff;color:var(--ink);border-bottom-left-radius:14px;
+  box-shadow:0 24px 60px rgba(3,8,40,.45)}
+.out{right:40px;background:var(--bot);color:#fff;border-bottom-right-radius:14px;
+  box-shadow:0 30px 70px rgba(10,20,90,.5),inset 0 2px 0 rgba(255,255,255,.28)}
+.l .in{background:#fff;box-shadow:0 24px 60px rgba(40,70,170,.22)}
+.l .out{box-shadow:0 30px 70px rgba(40,70,200,.35),inset 0 2px 0 rgba(255,255,255,.28)}
+.who{display:block;font-size:40px;line-height:52px;font-weight:700;color:#dff4ff;letter-spacing:0}
+.typ{position:absolute;right:40px;width:220px;height:132px;border-radius:52px;border-bottom-right-radius:14px;background:var(--bot)}
+.typ i{position:absolute;top:50px;width:30px;height:30px;border-radius:15px;background:#cfe6ff}
+.hl{position:relative;display:inline-block}
+.hl::before{content:"";position:absolute;left:-8px;right:-8px;bottom:6px;height:30px;border-radius:10px;
+  background:rgba(110,205,255,.55);transform:scaleX(var(--s,0));transform-origin:0 50%}
+.tag{position:absolute;display:flex;align-items:center;gap:22px;padding:26px 52px 26px 34px;border-radius:80px;
+  background:#0c1a5c;border:4px solid var(--acc);color:var(--acc);font-size:82px;font-weight:800;letter-spacing:-.02em;
+  box-shadow:0 0 60px rgba(110,205,255,.45)}
+/* chamada */
+.wm{position:absolute;font-size:84px;font-weight:800;letter-spacing:-.035em;white-space:pre}
+.hd{position:absolute;font-weight:800;letter-spacing:-.04em;white-space:pre;line-height:1}
+.btn{position:absolute;left:150px;top:1440px;width:780px;height:200px;border-radius:100px;background:var(--bot);
+  display:flex;align-items:center;justify-content:center;font-size:76px;font-weight:700;letter-spacing:-.02em;
+  box-shadow:0 30px 80px rgba(20,50,200,.55),inset 0 3px 0 rgba(255,255,255,.3)}
+.rip{position:absolute;left:150px;top:1440px;width:780px;height:200px;border-radius:100px;border:5px solid rgba(140,210,255,.9);opacity:0}
+.dot{position:absolute;width:6px;height:6px;border-radius:3px;background:#cfe0ff}
+</style>
+</head>
+<body>
+<div id="root" data-composition-id="main" data-start="0" data-duration="19.8" data-width="1080" data-height="1920"
+     data-fps="30" data-motion-blur="on" data-motion-blur-shutter="270">
+
+  <!-- A  0-5.92  pergunta do cliente (herói) que encolhe para a conversa; o robô responde na hora -->
+  <section id="sA" class="scene clip" data-start="0" data-duration="7.64" data-track-index="0">
+    <div class="ov" style="background:var(--gD)"></div>
+    <div id="lA" class="light" style="left:300px;top:1500px"></div>
+    <div id="camA" class="cam">
+      <div id="stA" class="stack">
+        <div id="q1" class="b in" style="top:560px">Vocês entregam
+no Centro?</div>
+        <div id="tyA" class="typ" style="top:848px"><i style="left:46px"></i><i style="left:95px"></i><i style="left:144px"></i></div>
+        <div id="a1" class="b out" style="top:848px"><span class="who">Robô</span>Sim, entregamos no
+Centro! A taxa de
+entrega para o bairro
+é de R$ 5. 🚚 Precisa
+fazer o pedido?</div>
+      </div>
+      <div id="hdA" class="head"><div class="av">Z</div><div><div class="hn">Hamburgueria do Zé</div><div class="hs">WhatsApp · atendimento automático</div></div></div>
+    </div>
+    <div class="ov vign"></div>
+  </section>
+
+  <!-- B  5.92-9.15  claro: "não sabe, não inventa" -->
+  <section id="sB" class="scene clip l" data-start="7.64" data-duration="5.0" data-track-index="0">
+    <div class="ov" style="background:var(--gL)"></div>
+    <div id="camB" class="cam">
+      <div id="stB" class="stack">
+        <div id="q3" class="b in" style="top:420px">Tem opção vegana?</div>
+        <div id="tyC" class="typ" style="top:640px"><i style="left:46px"></i><i style="left:95px"></i><i style="left:144px"></i></div>
+        <div id="a3" class="b out" style="top:640px"><span class="who">Robô</span>Essa eu <span id="h1" class="hl">não sei dizer</span>
+<span id="h2" class="hl">com certeza</span> 😕 Quer
+que eu <span id="h3" class="hl">chame alguém</span>
+<span id="h4" class="hl">da equipe</span> pra
+confirmar?</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- C  9.15-12.68  pede uma pessoa: o robô sai, a conversa vai para "humano" -->
+  <section id="sC" class="scene clip" data-start="12.64" data-duration="3.8" data-track-index="0">
+    <div class="ov" style="background:var(--gD)"></div>
+    <div id="lC" class="light" style="left:900px;top:300px"></div>
+    <div id="camC" class="cam">
+      <div id="stC" class="stack">
+        <div id="q4" class="b in" style="top:640px">Quero falar com
+uma pessoa</div>
+        <div id="tyD" class="typ" style="top:928px"><i style="left:46px"></i><i style="left:95px"></i><i style="left:144px"></i></div>
+        <div id="a4" class="b out" style="top:928px"><span id="who4" class="who" style="display:inline-block">Robô</span>
+Claro! Um atendente
+vai continuar a
+conversa com você.</div>
+        <div id="tag" class="tag" style="left:0;top:0"><svg width="70" height="70" viewBox="0 0 70 70"><circle cx="35" cy="22" r="15" fill="#6ecdff"/><path d="M8 66c2-17 13-26 27-26s25 9 27 26z" fill="#6ecdff"/></svg>humano</div>
+      </div>
+      <div id="hdC" class="head"><div class="av">Z</div><div><div class="hn">Hamburgueria do Zé</div><div class="hs">WhatsApp · atendimento automático</div></div></div>
+    </div>
+    <div class="ov vign"></div>
+  </section>
+
+  <!-- D  12.68-15.4  chamada -->
+  <section id="sD" class="scene clip" data-start="16.44" data-duration="3.36" data-track-index="0">
+    <div class="ov" style="background:var(--gD)"></div>
+    <div id="lD" class="light" style="left:540px;top:1240px"></div>
+    <div id="camD" class="cam">
+      <div id="lock" style="position:absolute;left:0;top:0">
+        <svg id="mark" viewBox="306 336 642 614" style="position:absolute;left:258px;top:400px;width:150px;height:144px;overflow:visible">
+          <defs>
+            <radialGradient id="orbG" cx="38%" cy="30%" r="80%"><stop offset="0" stop-color="#ffffff"/><stop offset=".28" stop-color="#d8ecff"/><stop offset=".68" stop-color="#7fb2ff"/><stop offset="1" stop-color="#3a68ff"/></radialGradient>
+            <linearGradient id="orbSh" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#1a3cc8" stop-opacity="0"/><stop offset="1" stop-color="#1a3cc8" stop-opacity=".55"/></linearGradient>
+          </defs>
+          <path d="M331.5 429.5 A68 68 0 0 1 399.5 361.5 H854 A68 68 0 0 1 922 429.5 V784.5 A50 50 0 0 1 872 834.5 H456.61 Q447.5 834.5 441.06 840.94 L363.94 918.06 A19 19 0 0 1 331.5 904.63 Z" fill="url(#orbG)"/>
+          <path d="M331.5 429.5 A68 68 0 0 1 399.5 361.5 H854 A68 68 0 0 1 922 429.5 V784.5 A50 50 0 0 1 872 834.5 H456.61 Q447.5 834.5 441.06 840.94 L363.94 918.06 A19 19 0 0 1 331.5 904.63 Z" fill="url(#orbSh)"/>
+        </svg>
+        <div id="wm" class="wm" style="left:436px;top:424px">RelayVoid</div>
+      </div>
+      <div id="d1" class="hd" style="left:0;top:690px;width:1080px;text-align:center;font-size:150px">Teste 1 mês</div>
+      <div id="d2" class="hd" style="left:0;top:850px;width:1080px;text-align:center;font-size:230px;color:var(--acc);text-shadow:0 0 50px rgba(110,205,255,.55)">grátis.</div>
+      <div id="d3" class="hd" style="left:0;top:1150px;width:1080px;text-align:center;font-size:62px;font-weight:600;letter-spacing:-.02em;color:#cfdcff">Sem cartão. Depois, R$ 97 por mês.</div>
+      <div id="rip" class="rip"></div>
+      <div id="btn" class="btn">Testar 1 mês grátis</div>
+    </div>
+    <div class="ov vign"></div>
+  </section>
+
+  <!-- poeira viva em todas as cenas -->
+  <div id="dust" class="clip ov" data-start="0" data-duration="19.8" data-track-index="1"></div>
+
+  <audio id="mix" class="clip" src="assets/mix.wav" data-start="0" data-duration="19.8" data-track-index="2"></audio>
+</div>
+
+<script>
+// poeira com semente fixa (determinística)
+(() => {
+  let s = 7; const r = () => (s = (s * 16807) % 2147483647) / 2147483647;
+  const d = document.getElementById('dust');
+  for (let i = 0; i < 46; i++) {
+    const e = document.createElement('div'); e.className = 'dot'; e.id = 'dt' + i;
+    const z = .4 + r() * 1.3; e.style.left = (r() * 1080) + 'px'; e.style.top = (r() * 1920) + 'px';
+    e.style.transform = `scale(${z})`; e.style.opacity = (.12 + r() * .4).toFixed(2); e.dataset.v = (20 + r() * 60).toFixed(1);
+    d.appendChild(e);
+  }
+})();
+
+const tl = gsap.timeline({ paused: true });
+const E = 'expo.out', P = 'power2.in';
+// chegada: pousa grande -> tamanho, desfoque -> nítido; 70 % do caminho nos primeiros 4-6 quadros
+function land(sel, t, o = {}) {
+  tl.fromTo(sel, { scale: o.s0 ?? .72, y: o.y0 ?? 46, x: o.x0 ?? 0, filter: `blur(${o.b ?? 14}px)`, opacity: 0 },
+    { scale: 1, y: 0, x: 0, filter: 'blur(0px)', duration: o.d ?? .42, ease: E, immediateRender: true }, t);
+  tl.to(sel, { opacity: 1, duration: .05, ease: 'none' }, t);
+}
+function typing(sel, t0, t1) {
+  land(sel, t0, { s0: .6, y0: 20, b: 6, d: .26 });
+  document.querySelectorAll(sel + ' i').forEach((dot, k) => {
+    for (let t = t0 + k * .09; t < t1 - .2; t += .36)
+      tl.to(dot, { y: -14, duration: .16, ease: 'sine.out' }, t).to(dot, { y: 0, duration: .18, ease: 'sine.in' }, t + .16);
+  });
+  tl.to(sel, { scale: .5, opacity: 0, duration: .1, ease: P }, t1 - .06);
+}
+gsap.set(['#q3', '#q4', '#a1', '#a3', '#a4', '#tyA', '#tyC', '#tyD', '#tag'], { opacity: 0 });
+gsap.set(['#q1', '#q3', '#q4'], { transformOrigin: '0% 100%' });
+gsap.set(['#a1', '#a3', '#a4', '#tyA', '#tyC', '#tyD'], { transformOrigin: '100% 100%' });
+
+// poeira e luzes: algo vivo o tempo todo
+document.querySelectorAll('.dot').forEach(e => tl.fromTo(e, { y: 0 }, { y: -(+e.dataset.v) * 19.8 / 10, duration: 19.8, ease: 'none' }, 0));
+tl.fromTo('#lA', { x: 0, y: 0 }, { x: 260, y: -420, duration: 7.64, ease: 'sine.inOut' }, 0);
+tl.fromTo('#lC', { x: 0, y: 0 }, { x: -240, y: 300, duration: 3.8, ease: 'sine.inOut' }, 12.64);
+tl.fromTo('#lD', { scale: .9 }, { scale: 1.15, duration: 3.36, ease: 'sine.out' }, 16.44);
+
+/* ---------- A ---------- */
+// a pergunta chega enorme (3x, desfocada) e pousa como herói no centro
+gsap.set('#stA', { transformOrigin: '390px 686px' });
+tl.fromTo('#stA', { x: 150, y: 214, scale: 1.5 }, { x: 150, y: 214, scale: 1.5, duration: .01 }, 0);
+tl.fromTo('#q1', { scale: 1.9, filter: 'blur(9px)', y: -30 }, { scale: 1, filter: 'blur(0px)', y: 0, duration: .5, ease: E, immediateRender: true }, 0);
+tl.to('#stA', { scale: 1.58, duration: 1.72, ease: 'sine.inOut' }, .2);                     // empurrão lento
+// a pergunta encolhe para o lugar dela na conversa; o cabeçalho desce
+tl.to('#stA', { x: 0, y: 0, scale: 1, duration: .5, ease: 'expo.inOut' }, 1.92);
+tl.fromTo('#hdA', { y: -260 }, { y: 0, duration: .5, ease: E, immediateRender: true }, 2.08);
+typing('#tyA', 2.38, 2.98);
+land('#a1', 2.96, { s0: .7, b: 16 });
+gsap.set('#camA', { transformOrigin: '600px 1140px' });
+tl.to('#camA', { scale: 1.12, y: 40, duration: 4.9, ease: 'sine.inOut' }, 2.5);
+tl.to('#camA', { y: -80, scale: 1.18, filter: 'blur(10px)', duration: .22, ease: P }, 7.42);   // sai acelerando
+
+/* ---------- B (claro) ---------- */
+tl.fromTo('#camB', { scale: 1.12, y: 60, filter: 'blur(14px)' }, { scale: 1, y: 0, filter: 'blur(0px)', duration: .5, ease: E, immediateRender: true }, 7.64);
+land('#q3', 7.64, { s0: .8, b: 8 });
+typing('#tyC', 8, 8.64);
+land('#a3', 8.62, { s0: .7, b: 16 });
+// "não inventa": a frase honesta acende (no ritmo da voz) e a câmera se aproxima dela
+tl.fromTo('#h1', { '--s': 0 }, { '--s': 1, duration: .32, ease: 'power3.out' }, 8.78);
+tl.fromTo('#h2', { '--s': 0 }, { '--s': 1, duration: .28, ease: 'power3.out' }, 9.02);
+tl.fromTo('#h3', { '--s': 0 }, { '--s': 1, duration: .3, ease: 'power3.out' }, 9.78);
+tl.fromTo('#h4', { '--s': 0 }, { '--s': 1, duration: .26, ease: 'power3.out' }, 10.02);
+gsap.set('#camB', { transformOrigin: '600px 1000px' });
+tl.to('#camB', { scale: 1.16, y: -70, duration: 3.75, ease: 'power2.inOut' }, 8.67);
+tl.to('#camB', { x: -140, filter: 'blur(12px)', duration: .2, ease: P }, 12.42);
+
+/* ---------- C ---------- */
+tl.fromTo('#camC', { x: 160, filter: 'blur(14px)' }, { x: 0, filter: 'blur(0px)', duration: .45, ease: E, immediateRender: true }, 12.64);
+land('#q4', 12.67, { s0: .78, b: 10 });
+typing('#tyD', 13.09, 13.71);
+land('#a4', 13.69, { s0: .7, b: 16 });
+// "o robô sai da conversa": a etiqueta Robô sai acelerando; entra a etiqueta "humano"
+tl.to('#who4', { x: 420, opacity: 0, filter: 'blur(10px)', duration: .34, ease: 'power3.in' }, 14.59);
+gsap.set('#tag', { x: 290, y: 1390 });
+tl.fromTo('#tag', { scale: 2.4, opacity: 0, filter: 'blur(18px)' }, { scale: 1, opacity: 1, filter: 'blur(0px)', duration: .5, ease: E, immediateRender: true }, 14.91);
+tl.to('#tag', { boxShadow: '0 0 110px rgba(110,205,255,.8)', duration: .4, ease: 'sine.inOut', yoyo: true, repeat: 1 }, 15.39);
+tl.to('#camC', { scale: 1.06, duration: 3.43, ease: 'sine.inOut' }, 12.79);
+tl.to('#camC', { scale: 1.16, filter: 'blur(12px)', duration: .2, ease: P }, 16.22);
+
+/* ---------- D ---------- */
+tl.fromTo('#lock', { scale: 3.4, x: -540 * 2.4, y: -560 * 2.4, filter: 'blur(24px)', opacity: 0 },
+  { scale: 1, x: 0, y: 0, filter: 'blur(0px)', duration: .55, ease: E, immediateRender: true }, 16.44);
+tl.to('#lock', { opacity: 1, duration: .05 }, 16.44);
+land('#d1', 16.66, { s0: 1.25, y0: -20, b: 12, d: .45 });
+land('#d2', 17.18, { s0: 1.35, y0: -10, b: 18, d: .5 });
+land('#d3', 17.54, { s0: .9, y0: 24, b: 8, d: .4 });
+land('#btn', 17.74, { s0: .8, y0: 60, b: 10, d: .45 });
+tl.to('#btn', { scaleX: 1.04, scaleY: .92, duration: .08, ease: 'power2.in' }, 18.31)           // clique: amassa 2-3 quadros
+  .to('#btn', { scaleX: 1, scaleY: 1, duration: .3, ease: E }, 18.39);
+gsap.set('#rip', { opacity: 0 });
+tl.fromTo('#rip', { opacity: .9, scale: 1 }, { opacity: 0, scale: 1.22, duration: .7, ease: 'power2.out', immediateRender: false }, 18.38);
+tl.to('#camD', { scale: .92, duration: 3.34, ease: 'power1.inOut' }, 16.46);                            // o final fica menor
+
+window.__timelines = window.__timelines || {};
+window.__timelines['main'] = tl;
+</script>
+</body>
+</html>

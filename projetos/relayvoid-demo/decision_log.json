@@ -1,0 +1,156 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "decisions": [
+    {
+      "decision_id": "d1",
+      "stage": "proposal",
+      "category": "approval_policy",
+      "subject": "Aprova\u00e7\u00e3o dos port\u00f5es",
+      "options_considered": [
+        {
+          "option_id": "auto",
+          "label": "Agente decide sem perguntar",
+          "score": 1,
+          "reason": "Regra permanente do usu\u00e1rio (CLAUDE.md): 'Em todo v\u00eddeo, escolher sozinho as skills e ferramentas mais eficientes para cada parte, sem perguntar.' Pedido: 'fa\u00e7a o v\u00eddeo do RelayVoid usando o OpenMontage, uma demonstra\u00e7\u00e3o'."
+        },
+        {
+          "option_id": "gates",
+          "label": "Parar em cada port\u00e3o",
+          "score": 0,
+          "reason": "o usu\u00e1rio pediu para n\u00e3o perguntar"
+        }
+      ],
+      "selected": "auto",
+      "reason": "Regra permanente do usu\u00e1rio (CLAUDE.md): 'Em todo v\u00eddeo, escolher sozinho as skills e ferramentas mais eficientes para cada parte, sem perguntar.' Pedido: 'fa\u00e7a o v\u00eddeo do RelayVoid usando o OpenMontage, uma demonstra\u00e7\u00e3o'."
+    },
+    {
+      "decision_id": "d2",
+      "stage": "proposal",
+      "category": "render_runtime_selection",
+      "subject": "Runtime de composi\u00e7\u00e3o",
+      "options_considered": [
+        {
+          "option_id": "hyperframes",
+          "label": "HyperFrames (HTML/GSAP)",
+          "score": 0.9,
+          "reason": "mesmo idioma do filme aprovado (HTML puro, GSAP), desfoque de movimento nativo"
+        },
+        {
+          "option_id": "remotion",
+          "label": "Remotion (React)",
+          "score": 0.6,
+          "reason": "bom para cenas prontas; trocaria o idioma visual aprovado"
+        },
+        {
+          "option_id": "ffmpeg",
+          "label": "FFmpeg",
+          "score": 0.1,
+          "reason": "s\u00f3 cortes"
+        }
+      ],
+      "selected": "hyperframes",
+      "reason": "Manter o mesmo mundo; regra do usu\u00e1rio"
+    },
+    {
+      "decision_id": "d3",
+      "stage": "proposal",
+      "category": "composition_mode",
+      "subject": "Modo de autoria",
+      "options_considered": [
+        {
+          "option_id": "atelier",
+          "label": "Feito \u00e0 m\u00e3o",
+          "score": 1,
+          "reason": "pe\u00e7a de marca"
+        },
+        {
+          "option_id": "templated",
+          "label": "Cenas prontas",
+          "score": 0.2,
+          "reason": "apar\u00eancia gen\u00e9rica"
+        }
+      ],
+      "selected": "atelier",
+      "reason": "pe\u00e7a de marca"
+    },
+    {
+      "decision_id": "d4",
+      "stage": "proposal",
+      "category": "voice_selection",
+      "subject": "Narra\u00e7\u00e3o",
+      "options_considered": [
+        {
+          "option_id": "elevenlabs_v4_BEC",
+          "label": "ElevenLabs eleven_v4, voz aprovada no filme",
+          "score": 1,
+          "reason": "mesma voz do filme"
+        },
+        {
+          "option_id": "piper",
+          "label": "Piper local",
+          "score": 0.3,
+          "reason": "sem voz pt-BR instalada"
+        }
+      ],
+      "selected": "elevenlabs_v4_BEC",
+      "reason": "mesmo mundo sonoro"
+    },
+    {
+      "decision_id": "d5",
+      "stage": "proposal",
+      "category": "music_source",
+      "subject": "M\u00fasica",
+      "options_considered": [
+        {
+          "option_id": "filme",
+          "label": "music.mp3 do filme aprovado",
+          "score": 1,
+          "reason": "mesmo mundo"
+        },
+        {
+          "option_id": "pixabay",
+          "label": "busca Pixabay",
+          "score": 0.4,
+          "reason": "outra cor sonora"
+        },
+        {
+          "option_id": "none",
+          "label": "sem m\u00fasica",
+          "score": 0.1,
+          "reason": ""
+        }
+      ],
+      "selected": "filme",
+      "reason": "mesmo mundo"
+    },
+    {
+      "decision_id": "d6",
+      "stage": "proposal",
+      "category": "concept_selection",
+      "subject": "Conceito",
+      "options_considered": [
+        {
+          "option_id": "c1",
+          "label": "A conversa inteira",
+          "score": 1,
+          "reason": "demonstra\u00e7\u00e3o"
+        },
+        {
+          "option_id": "c2",
+          "label": "Mito x realidade",
+          "score": 0.6,
+          "reason": ""
+        },
+        {
+          "option_id": "c3",
+          "label": "Painel",
+          "score": 0.5,
+          "reason": ""
+        }
+      ],
+      "selected": "c1",
+      "reason": "pedido de demonstra\u00e7\u00e3o"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "pipeline_type": "animation",
+  "stage": "edit",
+  "status": "completed",
+  "timestamp": "2026-12-11T23:42:35.035546+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "edit_decisions": {
+      "version": "1.0",
+      "render_runtime": "hyperframes",
+      "composition_mode": "atelier",
+      "cuts": [
+        {
+          "id": "A",
+          "source": "comp/index.html#sA",
+          "in_seconds": 0.0,
+          "out_seconds": 7.64
+        },
+        {
+          "id": "B",
+          "source": "comp/index.html#sB",
+          "in_seconds": 7.64,
+          "out_seconds": 12.64
+        },
+        {
+          "id": "C",
+          "source": "comp/index.html#sC",
+          "in_seconds": 12.64,
+          "out_seconds": 16.44
+        },
+        {
+          "id": "D",
+          "source": "comp/index.html#sD",
+          "in_seconds": 16.44,
+          "out_seconds": 19.8
+        }
+      ]
+    }
+  }
+}

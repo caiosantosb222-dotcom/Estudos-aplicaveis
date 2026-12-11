@@ -1,0 +1,28 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "pipeline_type": "animation",
+  "stage": "compose",
+  "status": "completed",
+  "timestamp": "2026-12-11T23:42:35.170551+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": true,
+  "artifacts": {
+    "render_report": {
+      "version": "1.0",
+      "outputs": [
+        {
+          "path": "projects/relayvoid-demo/renders/final.mp4",
+          "format": "mp4",
+          "resolution": "1080x1920",
+          "duration_seconds": 19.8
+        }
+      ],
+      "render_time_seconds": 124.5,
+      "verification_notes": [
+        "look.py: G0 PASS, G2 PASS, G3 PASS (end hold 1.35 s); -14.0 LUFS, TP -1.4 dBFS; hyperframes check ok; lint G5 flags only the WhatsApp chat header (product UI)."
+      ]
+    }
+  }
+}

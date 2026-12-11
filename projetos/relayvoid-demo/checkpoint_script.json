@@ -1,0 +1,44 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "pipeline_type": "animation",
+  "stage": "script",
+  "status": "completed",
+  "timestamp": "2026-12-11T23:42:34.766383+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": true,
+  "human_approved": true,
+  "artifacts": {
+    "script": {
+      "version": "1.0",
+      "title": "RelayVoid: o rob\u00f4 na conversa",
+      "total_duration_seconds": 19.8,
+      "sections": [
+        {
+          "id": "A",
+          "text": "Um cliente pergunta no WhatsApp. O Relay Void responde na hora, com as informa\u00e7\u00f5es do seu neg\u00f3cio.",
+          "start_seconds": 0.0,
+          "end_seconds": 7.64
+        },
+        {
+          "id": "B",
+          "text": "Quando n\u00e3o sabe, n\u00e3o inventa: chama a sua equipe.",
+          "start_seconds": 7.64,
+          "end_seconds": 12.64
+        },
+        {
+          "id": "C",
+          "text": "E se o cliente pede uma pessoa, o rob\u00f4 sai da conversa.",
+          "start_seconds": 12.64,
+          "end_seconds": 16.44
+        },
+        {
+          "id": "D",
+          "text": "Teste um m\u00eas gr\u00e1tis.",
+          "start_seconds": 16.44,
+          "end_seconds": 19.8
+        }
+      ]
+    }
+  }
+}

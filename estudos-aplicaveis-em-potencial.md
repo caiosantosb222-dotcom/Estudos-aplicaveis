@@ -397,6 +397,27 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
+## 14. Demo do RelayVoid feita pelo OpenMontage (aplica os estudos 10, 12 e 13)
+- **Fonte:** pipeline "animation" do OpenMontage (github.com/OpenMontageInc/OpenMontage) com render HyperFrames; dados reais do relayvoid.com. Pedido: "faça o vídeo do Relayvoid usando o OpenMontage uma demonstração".
+- **Data:** 2026-12-11
+- **Arquivos:** `/home/user/relayvoid-demo-openmontage.mp4`; projeto em `/home/user/OpenMontage/projects/relayvoid-demo/` (`comp/index.html`, checkpoints, `NOTE.md`). Cópia no repositório: `projetos/relayvoid-demo/`.
+- **Status:** pronto; aguardando a opinião do usuário.
+
+**Pontos aplicáveis:**
+- **OpenMontage na prática:** cada etapa grava um checkpoint validado por schema estrito (campos a mais quebram); a pré-aprovação do usuário vai no `decision_log` como `approval_policy`.
+- **Narração em falas soltas:** cortar a narração por frase (tempos por palavra) e espaçar as falas dá tempo de leitura sem gerar áudio novo.
+- **`hyperframes check`** pega leitura curta, contraste e tweens sobrepostos antes do render; `snapshot --at` mostra quadros soltos em segundos.
+- **Conferir o HTML depois de cortar uma cena:** remover só a animação deixa o elemento parado na tela.
+- **Pausa final longa:** resolver com um zoom lento mais visível na última cena, sem mexer no áudio.
+
+**Resultados da aplicação:**
+- 19,8 s, 1080x1920, 60 q/s, render em ~2 min. `look.py`: G0, G2 e G3 passam (pausa final 1,35 s); −14 LUFS. G5 aponta só o cabeçalho do chat (interface do produto).
+- Custo $0: voz ElevenLabs (mesma voz do filme aprovado), música e efeitos do filme aprovado.
+- Ponto fraco: movimento médio 0,9/255, bem abaixo da faixa humana.
+- **Opinião do usuário:** (aguardando)
+
+---
+
 ## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
 - **Dados novos (2026-12-10):**
   - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).

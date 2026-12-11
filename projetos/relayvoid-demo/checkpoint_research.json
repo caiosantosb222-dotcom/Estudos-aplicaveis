@@ -1,0 +1,133 @@
+{
+  "version": "1.0",
+  "project_id": "relayvoid-demo",
+  "pipeline_type": "animation",
+  "stage": "research",
+  "status": "completed",
+  "timestamp": "2026-12-11T23:27:46.526432+00:00",
+  "checkpoint_policy": "guided",
+  "human_approval_required": false,
+  "human_approved": false,
+  "artifacts": {
+    "research_brief": {
+      "version": "1.0",
+      "topic": "RelayVoid: demonstra\u00e7\u00e3o do rob\u00f4 respondendo no WhatsApp",
+      "research_date": "2026-12-11",
+      "landscape": {
+        "existing_content": [
+          {
+            "title": "An\u00fancio squad.com (refer\u00eancia medida)",
+            "source": "estudo-movimentos-squad-24fps.md",
+            "angle": "gancho com n\u00famero, dor, prova, marca, chamada",
+            "what_it_covers": "ritmo e passagens de um an\u00fancio de SaaS 9:16"
+          },
+          {
+            "title": "Filme RelayVoid mundo azul (estudo 13)",
+            "source": "projetos/relayvoid-filme",
+            "angle": "dor de responder tarde e lista de fun\u00e7\u00f5es",
+            "what_it_covers": "promessa do produto falada, sem mostrar uma conversa inteira"
+          },
+          {
+            "title": "Demo 'Teste o rob\u00f4' do relayvoid.com",
+            "source": "https://relayvoid.com",
+            "angle": "pergunte como cliente",
+            "what_it_covers": "respostas reais da IA para a Hamburgueria do Z\u00e9 (dados fict\u00edcios do site)"
+          }
+        ],
+        "saturated_angles": [
+          "lista de fun\u00e7\u00f5es com checks",
+          "contador de tempo de resposta"
+        ],
+        "underserved_gaps": [
+          "mostrar a conversa real: pergunta, resposta, o 'n\u00e3o sei' honesto e a passagem para uma pessoa"
+        ]
+      },
+      "data_points": [
+        {
+          "claim": "Resposta real: 'Sim, entregamos no Centro! A taxa de entrega para o bairro \u00e9 de R$ 5. \ud83d\ude9a Precisa fazer o pedido?'",
+          "source_url": "https://relayvoid.com/assets/landing-BGpKiOt5.js",
+          "credibility": "primary_source"
+        },
+        {
+          "claim": "Resposta real quando n\u00e3o sabe: 'Essa eu n\u00e3o sei dizer com certeza \ud83d\ude15 Quer que eu chame algu\u00e9m da equipe pra confirmar?'",
+          "source_url": "https://relayvoid.com/assets/landing-BGpKiOt5.js",
+          "credibility": "primary_source"
+        },
+        {
+          "claim": "Pedido de pessoa: 'Claro! Um atendente vai continuar a conversa com voc\u00ea.' e a conversa vai para a equipe",
+          "source_url": "https://relayvoid.com/assets/landing-BGpKiOt5.js",
+          "credibility": "primary_source"
+        },
+        {
+          "claim": "1 m\u00eas gr\u00e1tis, sem cart\u00e3o; depois R$ 97 por m\u00eas, sem fidelidade",
+          "source_url": "https://relayvoid.com",
+          "credibility": "primary_source"
+        }
+      ],
+      "audience_insights": {
+        "common_questions": [
+          "Ele responde certo?",
+          "E se ele n\u00e3o souber?",
+          "Posso assumir a conversa?"
+        ],
+        "misconceptions": [
+          {
+            "myth": "rob\u00f4 de WhatsApp inventa resposta",
+            "reality": "quando n\u00e3o sabe, diz que vai confirmar e chama a equipe"
+          }
+        ],
+        "knowledge_level": "dono de pequeno neg\u00f3cio, sem conhecimento t\u00e9cnico"
+      },
+      "angles_discovered": [
+        {
+          "name": "A conversa inteira",
+          "hook": "Um cliente pergunta no WhatsApp.",
+          "type": "narrative",
+          "why_now": "o filme anterior falou da promessa; falta mostrar a conversa",
+          "grounded_in": [
+            "data_points[0]"
+          ]
+        },
+        {
+          "name": "O 'n\u00e3o sei' honesto",
+          "hook": "Quando n\u00e3o sabe, n\u00e3o inventa.",
+          "type": "contrarian",
+          "why_now": "medo comum de IA inventar"
+        },
+        {
+          "name": "Passa para a equipe",
+          "hook": "O rob\u00f4 sai da conversa.",
+          "type": "evergreen",
+          "why_now": "dono quer controle"
+        }
+      ],
+      "sources": [
+        {
+          "url": "https://relayvoid.com",
+          "title": "RelayVoid landing",
+          "used_for": "oferta, pre\u00e7o e textos"
+        },
+        {
+          "url": "https://relayvoid.com/assets/landing-BGpKiOt5.js",
+          "title": "Dados da demo 'Teste o rob\u00f4'",
+          "used_for": "falas reais do rob\u00f4"
+        },
+        {
+          "url": "https://github.com/caiosantosb222-dotcom/Estudos-aplicaveis/blob/main/estudo-filme-completo-azul.md",
+          "title": "Estudo 13",
+          "used_for": "mundo azul e gram\u00e1tica de passagens"
+        },
+        {
+          "url": "https://github.com/caiosantosb222-dotcom/Estudos-aplicaveis/blob/main/estudo-critica-relayvoid-vs-squad.md",
+          "title": "Estudo 12",
+          "used_for": "mostrar a conversa, um acento, movimento motivado"
+        },
+        {
+          "url": "https://github.com/caiosantosb222-dotcom/Estudos-aplicaveis/blob/main/estudo-abertura-fluida-4s.md",
+          "title": "Estudo 10",
+          "used_for": "fluidez e desfoque de movimento"
+        }
+      ]
+    }
+  }
+}
