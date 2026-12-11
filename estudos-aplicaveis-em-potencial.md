@@ -371,6 +371,30 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
+## 13. Filme completo do RelayVoid no mundo azul (aplica os estudos 8, 10 e 12)
+- **Fonte:** o anúncio da squad.com medido quadro a quadro (24 q/s), a abertura fluida do estudo 10 e a avaliação externa do estudo 12. Pedido: "faça o vídeo dnv completo".
+- **Data:** 2026-12-11
+- **Estudo completo:** `/home/user/estudo-filme-completo-azul.md` (medidas novas, técnicas, armadilhas).
+- **Arquivos:**
+  - `/home/user/relayvoid-maxx/film/completo/final/relayvoid_azul_120fps.mp4` (e as versões `_60fps` e `_30fps`).
+  - Referência ao lado: `film/completo/final/relayvoid_azul_comparativo_referencia.mp4`.
+  - Projeto editável: `film/completo/filme.html` (+ `core.js`, `s1.js`, `s2.js`, `s3.js`, `main.js`). Nota: `film/completo/NOTE.md`.
+- **Status:** pronto; aguardando a opinião do usuário.
+
+**Pontos aplicáveis:**
+- **Passagem curta da referência (6 vezes no filme):** corte → mosaico do quadro novo (1 q) → quadro novo desfocado e brilhando (1 q) → flash de 1 q (negativo vindo do escuro; queda escura vindo do claro) → meio quadro → limpo.
+- **Mosaico com média por bloco:** desfocar antes de amostrar cada bloco; senão texto fino some no mosaico. O conteúdo novo já deve estar na tela no corte.
+- **Item de lista:** chega aceso (cor de destaque com brilho) e esfria para branco em 4 a 9 quadros.
+- **Chão que inclina depois do chicote:** cisalhar o mundo (barras de pé, pés seguindo o chão até ~12°) e girar só um pouco o texto (~5°).
+- **Comparação em duas linhas** (referência em cima, o nosso embaixo) nos tempos exatos dos quadros da referência; medir caixas de texto com limiar de brilho em vez de estimar no olho.
+- **Render longo em trechos paralelos** com início e fim em múltiplos de 1/30 s: junta sem emenda em 120, 60 e 30 q/s.
+
+**Resultados da aplicação:**
+- (preencher com os números do render final)
+- **Opinião do usuário:** (preencher)
+
+---
+
 ## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
 - **Dados novos (2026-12-10):**
   - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).
@@ -395,9 +419,10 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 **Ajuste do vídeo 4 (feito no vídeo 5):** no WhatsApp, a IA responde sozinha 24 h. No chat do site, quem responde é a equipe.
 
 ## Pendências
-- [ ] Renderizar de novo os filmes completos (verde e 3 cores) para tirar a contagem de preço dos MP4, ou fazer o próximo filme já com o plano do estudo 12.
+- [x] Fazer o próximo filme já com o plano do estudo 12: feito no estudo 13 (mundo azul, R$ 97 sem contagem). Os MP4 antigos (verde e 3 cores) continuam com a contagem.
 - [x] Escolher a versão do filme com a marca (estudo 9). O usuário reprovou as três por estarem "duras"; a abertura foi refeita no estudo 10.
-- [ ] Opinião do usuário sobre a abertura de 4 s (estudo 10) e escolha da cor. Se aprovar, levar a mesma técnica (exposição de 1/40 s, 960 amostras/s) para o resto do filme.
+- [x] Levar a técnica da abertura de 4 s (exposição de 1/40 s) para o filme inteiro: feito no estudo 13, no tema azul.
+- [ ] Opinião do usuário sobre o filme completo azul (estudo 13).
 - [x] Refazer a contagem do vídeo 4. Resolvido: o vídeo 5 não usa contagem.
 - [ ] Adicionar música ao vídeo 5. Os efeitos sonoros já estão. O Pixabay bloqueia downloads daqui; o Mixkit funciona. Dá para usar a mesma faixa do vídeo 7 (Infinity).
 - [ ] Voz do vídeo 5. No vídeo 7 usei Gabriel - Casual (há um take B no flow da ElevenLabs). Plano gratuito: 6.204 de 10.000 caracteres restantes em 2026-12-08 (renova em 2026-12-31). Conferir se o plano gratuito permite uso comercial antes de publicar. Outras vozes pt-BR: Davi, Marcio - Viral Hook Narrator, Isabela - Commercial & Corporate, Samuel - Deep & Corporate.
