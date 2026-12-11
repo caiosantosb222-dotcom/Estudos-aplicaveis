@@ -271,8 +271,47 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
   - Cerca de 40 minutos para as três versões em paralelo.
   - Depois do ajuste, renderizei de novo só os últimos 2,35 s e emendei num quadro-chave (cerca de 2 minutos). A emenda foi conferida quadro a quadro: 4224 de 4224.
   - Também gerei `comparativo_3_versoes.mp4`: as três versões lado a lado, para escolher.
-- **Escolha do usuário:** (preencher) qual versão e por quê.
-- **Publicação:** (preencher após postar) plataforma, retenção nos 3 s iniciais, cliques.
+- **Opinião do usuário (2026-12-11):** reprovou as três: "horrível", "muito dura", "a da referência é impecável". Pediu para refazer só os 4 s iniciais, o mais fluido possível, com desfoque em cada quadrado que se mexe (estudo 10).
+- **O que mudar:** a exposição de 1/120 s estrobava os movimentos rápidos; o anel 3D tinha inclinação fixa e quadrados em traço fino. Corrigido no estudo 10.
+
+---
+
+## 10. Abertura fluida de 4 s: anel 3D, cartão e grade (refaz o começo do estudo 8)
+- **Fonte:** primeiros 4 s do anúncio da squad.com (o mesmo do estudo 8) e a crítica do usuário às 3 versões do estudo 9. Pedido: só a primeira cena, o mais fluida possível, com desfoque em cada quadrado que se mexe.
+- **Data:** 2026-12-11
+- **Estudo completo:** `/home/user/estudo-abertura-fluida-4s.md` (medidas, técnicas, armadilhas).
+- **Arquivos:**
+  - `/home/user/relayvoid-maxx/film/abertura/abertura_v1-cobalto_120fps.mp4`, `abertura_v2-por-do-sol_120fps.mp4`, `abertura_v3-lilas-pop_120fps.mp4` (e as versões `_60fps` e `_30fps`).
+  - Referência ao lado da versão Cobalto: `film/abertura/abertura_comparativo_referencia.mp4`.
+  - Projeto editável: `film/abertura/abertura.html` (3 temas) e o renderizador `film/abertura/render_exposure.mjs`.
+  - Nota: `film/abertura/NOTE.md`.
+- **Status:** pronto; aguardando a opinião do usuário.
+
+**Pontos aplicáveis:**
+- **"Duro" costuma ser exposição curta.**
+  - Exposição = borrão medido na referência ÷ velocidade do objeto.
+  - Na referência deu 1/48 a 1/27 s. O filme anterior usava 1/120 s e estrobava.
+- **Exposição maior que um quadro:**
+  - Amostrar a cena muitas vezes por segundo e tirar a média de uma janela centrada em cada quadro.
+  - Uma passada gera 120, 60 e 30 fps com o mesmo borrão.
+- **Rastro sem "pente":**
+  - Amostragem alta (960/s).
+  - Um desfoque extra do tamanho do passo de cada objeto entre duas amostras.
+  - Testar num trecho curto antes do render inteiro.
+- **Anel 3D de quadrados sempre de frente:** a inclinação despenca e o lado próximo gira; escala pela profundidade; foco fraco perto e forte longe.
+- **Spline monotônica pelas chaves medidas:** passa por todos os pontos, sem ultrapassar e sem quinas.
+- **Flash "negativo" que mantém a cor:** `backdrop-filter: invert(1) hue-rotate(180deg)`, não `mix-blend-mode: difference` (que deixa o azul amarelo sujo).
+
+**Resultados da aplicação:**
+- **Render:** 3 versões × 3.856 amostras (960/s; média de 24 = 1/40 s), cerca de 15 min em paralelo. Uma passada gera 120, 60 e 30 fps.
+- **Degraus:**
+  - A 480/s apareciam cópias nítidas dos quadrados rápidos.
+  - A 960/s, com o desfoque pela velocidade, o rastro ficou contínuo. Conferido a 120 fps no giro, no chicote, no flash e na batida.
+- **Portões:**
+  - G0, G2 e G5 passam nas três.
+  - G3 reprova pelo script porque o vídeo termina em movimento. É de propósito: foi pedido o trecho exato de 4 s.
+- **Movimento médio a 30 fps:** 9,9 (Cobalto), 8,4 (Pôr do sol) e 13,7 (Lilás Pop).
+- **Opinião do usuário:** (preencher)
 
 ---
 
@@ -300,7 +339,8 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 **Ajuste do vídeo 4 (feito no vídeo 5):** no WhatsApp, a IA responde sozinha 24 h. No chat do site, quem responde é a equipe.
 
 ## Pendências
-- [ ] Escolher a versão do filme com a marca (Cobalto, Pôr do sol ou Lilás Pop) e registrar o motivo no estudo 9.
+- [x] Escolher a versão do filme com a marca (estudo 9). O usuário reprovou as três por estarem "duras"; a abertura foi refeita no estudo 10.
+- [ ] Opinião do usuário sobre a abertura de 4 s (estudo 10) e escolha da cor. Se aprovar, levar a mesma técnica (exposição de 1/40 s, 960 amostras/s) para o resto do filme.
 - [x] Refazer a contagem do vídeo 4. Resolvido: o vídeo 5 não usa contagem.
 - [ ] Adicionar música ao vídeo 5. Os efeitos sonoros já estão. O Pixabay bloqueia downloads daqui; o Mixkit funciona. Dá para usar a mesma faixa do vídeo 7 (Infinity).
 - [ ] Voz do vídeo 5. No vídeo 7 usei Gabriel - Casual (há um take B no flow da ElevenLabs). Plano gratuito: 6.204 de 10.000 caracteres restantes em 2026-12-08 (renova em 2026-12-31). Conferir se o plano gratuito permite uso comercial antes de publicar. Outras vozes pt-BR: Davi, Marcio - Viral Hook Narrator, Isabela - Commercial & Corporate, Samuel - Deep & Corporate.
