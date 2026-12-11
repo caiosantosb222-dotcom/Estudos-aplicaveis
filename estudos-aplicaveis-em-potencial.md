@@ -236,6 +236,46 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
+## 9. Identidade do RelayVoid no filme: 3 versões a partir do logo (aplica o estudo 8)
+- **Fonte:** pedido do usuário com o logo do RelayVoid (balão de conversa em traço branco), sobre o filme do estudo 8. Pedido: melhorar curvas e movimento, usar a identidade da marca, sem verde e sem preto, 2 ou 3 versões para ele escolher.
+- **Data:** 2026-12-11
+- **Estudo completo:** `/home/user/estudo-identidade-relayvoid-3-temas.md` (vetor do logo, balão em qualquer tamanho, temas, curva que atravessa o corte, armadilhas).
+- **Arquivos:**
+  - `/home/user/relayvoid-maxx/film/v1-cobalto_120fps.mp4`, `v2-por-do-sol_120fps.mp4`, `v3-lilas-pop_120fps.mp4` (e as versões `_60fps`).
+  - Lado a lado, para escolher: `film/comparativo_3_versoes.mp4`.
+  - Projeto editável: `film/base.html` (os 3 temas) e `film/build.sh` (gera os 3 arquivos).
+  - Nota: `film/NOTE.md`.
+- **Status:** pronto; o usuário vai escolher a versão.
+
+**Pontos aplicáveis:**
+- **O logo vira o desenho do filme:** balão vazio = mensagem sem resposta; os cartões têm os cantos e o rabicho do logo; na virada, o balão da pergunta se esvazia e vira o logo. Teste: tapando o logo, a ideia deixa de funcionar.
+- **Comparação justa:** um arquivo base com temas (variáveis de cor, fonte e material). Tempos, voz e som iguais; só a identidade muda.
+- **Três identidades bem diferentes:**
+  - Cobalto: traço fino e luz branca.
+  - Pôr do sol: serifada, vidro e brilho quente; a perda é "esfriar".
+  - Lilás Pop: chapado, contorno grosso e sombra dura.
+- **Uma cor de destaque com um sentido só** ("respondido") e outra só para a perda.
+- **Movimento que atravessa o corte:** começa acelerando 5 quadros antes e freia depois, com a mesma velocidade no corte. O objeto muda de cena sem tranco.
+- **Varredura de trancos:** medir a velocidade de cada movimento a 120 fps e corrigir os arranques secos no meio do plano. Batidas de propósito ficam.
+- **Emendar só o fim:** se só o fim mudou, renderizar de novo a partir de um quadro-chave e emendar, provando com o md5 de cada quadro (passo a passo no estudo completo).
+
+**Resultados da aplicação:**
+- **Portões (arquivos finais):**
+  - G0, G2 e G5 passam nas três.
+  - G3 (pausa final, a 30 fps): 1,10 s (Cobalto), 1,23 s (Pôr do sol) e 1,17 s (Lilás Pop).
+  - Movimento médio a 30 fps: 5,0, 4,6 e 5,0, dentro da faixa de filmes feitos por pessoas (4,4 a 9,8).
+  - O G3 reprovou no primeiro render final (3,50 s e 1,70 s). Corrigi com um gesto final mais forte ("grátis" cresce 10 % e a câmera recua até 0,86).
+- **Curvas:** 7 arranques secos corrigidos. Os trancos que sobraram são de propósito (batida do "outro lugar" e clique do botão).
+- **Render:**
+  - 1080×1920, 120 fps, com desfoque de movimento (obturador de 360°, 4 amostras por quadro). Versões de 60 fps com os quadros pares.
+  - Cerca de 40 minutos para as três versões em paralelo.
+  - Depois do ajuste, renderizei de novo só os últimos 2,35 s e emendei num quadro-chave (cerca de 2 minutos). A emenda foi conferida quadro a quadro: 4224 de 4224.
+  - Também gerei `comparativo_3_versoes.mp4`: as três versões lado a lado, para escolher.
+- **Escolha do usuário:** (preencher) qual versão e por quê.
+- **Publicação:** (preencher após postar) plataforma, retenção nos 3 s iniciais, cliques.
+
+---
+
 ## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
 - **Dados novos (2026-12-10):**
   - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).
@@ -260,6 +300,7 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 **Ajuste do vídeo 4 (feito no vídeo 5):** no WhatsApp, a IA responde sozinha 24 h. No chat do site, quem responde é a equipe.
 
 ## Pendências
+- [ ] Escolher a versão do filme com a marca (Cobalto, Pôr do sol ou Lilás Pop) e registrar o motivo no estudo 9.
 - [x] Refazer a contagem do vídeo 4. Resolvido: o vídeo 5 não usa contagem.
 - [ ] Adicionar música ao vídeo 5. Os efeitos sonoros já estão. O Pixabay bloqueia downloads daqui; o Mixkit funciona. Dá para usar a mesma faixa do vídeo 7 (Infinity).
 - [ ] Voz do vídeo 5. No vídeo 7 usei Gabriel - Casual (há um take B no flow da ElevenLabs). Plano gratuito: 6.204 de 10.000 caracteres restantes em 2026-12-08 (renova em 2026-12-31). Conferir se o plano gratuito permite uso comercial antes de publicar. Outras vozes pt-BR: Davi, Marcio - Viral Hook Narrator, Isabela - Commercial & Corporate, Samuel - Deep & Corporate.
