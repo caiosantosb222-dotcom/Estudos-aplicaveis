@@ -201,7 +201,54 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
-## Produto: RelayVoid (informado pelo usuário, 2026-12-07)
+## 8. Anúncio da squad.com refeito com o RelayVoid (movimento medido quadro a quadro)
+- **Fonte:** anúncio da squad.com no Instagram, arquivo enviado pelo usuário (720×1280, 23,976 fps, 36,7 s).
+- **Data:** 2026-12-10
+- **Estudo completo:** `/home/user/estudo-movimentos-squad-24fps.md` (curvas medidas e como reproduzir).
+- **Arquivos:**
+  - `/home/user/relayvoid-maxx/film/final_120fps.mp4` e `final_60fps.mp4` (9:16, 35,2 s, com voz, música e efeitos).
+  - Projeto editável: `/home/user/relayvoid-maxx/film/index.html`.
+  - Nota: `film/NOTE.md`.
+  - Medidas: `/home/user/relayvoid-maxx/.reanimate/ref/spec.md`.
+- **Status:** pronto, ainda não publicado.
+
+**Pontos aplicáveis:**
+- Medir cada movimento quadro a quadro (24 fps) e ajustar as curvas pelos números, não no olho. Curvas encontradas:
+  - **Anel:** a velocidade cai até um ritmo constante: v = 1 + 4,6·e^(−t/0,35).
+  - **Zoom pelo anel:** acelera: 1 + 2,43·t^1,6.
+  - **Batida:** o cartão vai de 0,80 a 1,01, recua para 0,95 e volta a 1,0; a palavra entra freando em 4 quadros.
+  - **Relógio:** giro em curva de 2º grau e a câmera "respira".
+  - **Giro do cartão:** a face que sai acelera e a que entra freia.
+  - **Barra:** cresce acelerando e freia no fim.
+- Animar por segundos, não por quadros. Assim o mesmo filme sai em 30, 60 ou 120 fps com os mesmos tempos.
+- **120 fps com desfoque de movimento:** obturador de 360° (6 amostras por quadro). A versão de 60 fps são os quadros pares do mesmo render: mesma exposição (1/120 s, igual a 60 fps a 180°). Um render, duas versões.
+- **Render longo:** dividir em 3 partes, rodar em paralelo e juntar sem recodificar.
+- **Texto pequeno sobre palavra grande:** com mais de 2× de diferença, parece rótulo de slide. Manter perto de 1,4×, como a referência.
+- **Final:** o último movimento termina junto com a última palavra. Depois, uma pausa de 0,6 a 1,4 s, nunca 4,8 s como a referência.
+
+**Resultados da aplicação:**
+- **Movimentos:** erro de tempo mediano de 1 a 12 ms (limite de ±80 ms).
+- **Cortes:** 21 de 26 no mesmo quadro da referência; os outros 5 conferidos à mão.
+- **Som:** −14,2 LUFS, pico de −1,0 dBTP. A música abaixa 9 dB sob a voz.
+- **Render:** 120 fps × 6 amostras = 25.344 capturas em 26 min, em 3 partes paralelas (4 CPUs). A parte com o anel 3D foi a mais lenta (0,8 quadro/s contra 1,3 das outras). Uma correção na abertura (2 s) levou 5 min, porque só aquele trecho foi refeito e emendado num quadro-chave.
+- **Publicação:** (preencher após postar) plataforma, retenção nos 3 s iniciais, cliques.
+- **O que mudar:**
+
+---
+
+## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
+- **Dados novos (2026-12-10):**
+  - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).
+  - **Atendimento:** responde o WhatsApp do negócio na hora, 24 h (madrugada, fim de semana, feriado). Não é robô de "digite 1": entende o texto normal.
+  - **Configuração:** você ensina uma vez, com um texto.
+  - **Quando não sabe:** não inventa; diz que vai verificar e chama você.
+  - **Atendimento humano:** para quando o cliente pede uma pessoa.
+  - **Painel da equipe:** vários atendentes no mesmo número, etiquetas, nenhuma mensagem perdida.
+  - **Número:** continua o mesmo; conecta por QR code, como o WhatsApp Web; guia de 3 passos.
+  - **Preço:** R$ 97 por mês (pouco mais de R$ 3 por dia); primeiro mês grátis sem cartão; sem fidelidade.
+  - **Para ser honesto:** às vezes precisa reconectar; não faz disparo em massa; os dados ficam seguros.
+  - **Demo:** relayvoid.com ("Hamburgueria do Zé").
+  - **Não usar como real:** o exemplo "Estamos abertos até 23h, sim 😊" e o emoji foram inventados pelo usuário.
 - **O que é:** atendimento automático no WhatsApp com IA, 24 horas por dia.
 - **Personalização:** a IA usa preços, serviços e regras do estabelecimento. O tom pode mudar (mais elegante, mais direto etc.).
 - **Transferência para humano:** quando o cliente pede um atendente ou fica claro que quer um humano, a conversa vai para uma etiqueta "humano".
