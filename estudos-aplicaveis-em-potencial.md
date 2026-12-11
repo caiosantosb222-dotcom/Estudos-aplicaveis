@@ -345,6 +345,32 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
+## 12. Avaliação externa: filme do RelayVoid (azul) contra o da Squad
+- **Fonte:** avaliação colada pelo usuário, com uma parte geral e uma segundo a segundo. Compara o filme Cobalto do estudo 9 com o anúncio da Squad.
+- **Data:** 2026-12-11
+- **Estudo completo:** `/home/user/estudo-critica-relayvoid-vs-squad.md` (resumo, o que conferi nos arquivos, o que concordo e onde tomo cuidado).
+- **Status:** estudado; um erro real corrigido na fonte.
+
+**Pontos aplicáveis:**
+- **Um mundo só:** fundo escuro com a cor da marca como luz, partículas e profundidade. Nada de alternar azul forte e branco estourado.
+- **Mostrar, não dizer:** uma conversa de WhatsApp real no centro do filme (chega, ninguém responde, cliente vai embora; depois o RelayVoid responde na hora). Só com o que o produto faz.
+- **Lista vira interface:** cada função é um acontecimento separado (check, linha, brilho), sem frases somadas paradas no mesmo lugar.
+- **Movimento secundário sempre ligado,** fraco: partículas, luz, deriva da câmera.
+- **Movimento motivado:** o relógio anda; um contador só conta o que pode contar. **Preço nunca conta.**
+- **Transição por objeto** (o balão que vira a marca foi o ponto elogiado) e uma palavra-herói por cena.
+- **Copy de situação, não de função** (conferir cada frase com o usuário) e chamada final maior.
+- **"Resolução não é direção de arte":** 120 fps e bitrate alto não salvam um filme sem mundo e sem história.
+
+**Resultados da aplicação:**
+- **Preço errado confirmado e corrigido:**
+  - Nos quadros 697–705 (23,2–23,5 s), o filme mostrava R$ 91, R$ 94 e R$ 96 antes de R$ 97. Era uma contagem copiada da Squad (97 % → 100 %).
+  - Agora o R$ 97 entra direto em `film/base.html` (3 cores) e `film/index.html` (verde). Conferido em stills.
+  - Os MP4 antigos ainda têm a contagem; só mudam num novo render.
+- **Próximo filme completo:** aplicar os pontos acima, junto com a técnica de movimento do estudo 10.
+- **Decisão do usuário:** estética "cinematográfica como a Squad" ou "Apple/Stripe" (pergunta da própria avaliação).
+
+---
+
 ## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
 - **Dados novos (2026-12-10):**
   - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).
@@ -369,6 +395,7 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 **Ajuste do vídeo 4 (feito no vídeo 5):** no WhatsApp, a IA responde sozinha 24 h. No chat do site, quem responde é a equipe.
 
 ## Pendências
+- [ ] Renderizar de novo os filmes completos (verde e 3 cores) para tirar a contagem de preço dos MP4, ou fazer o próximo filme já com o plano do estudo 12.
 - [x] Escolher a versão do filme com a marca (estudo 9). O usuário reprovou as três por estarem "duras"; a abertura foi refeita no estudo 10.
 - [ ] Opinião do usuário sobre a abertura de 4 s (estudo 10) e escolha da cor. Se aprovar, levar a mesma técnica (exposição de 1/40 s, 960 amostras/s) para o resto do filme.
 - [x] Refazer a contagem do vídeo 4. Resolvido: o vídeo 5 não usa contagem.
