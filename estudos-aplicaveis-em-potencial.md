@@ -315,6 +315,36 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
+## 11. Reel "20 princípios de UX e animação em menos de 30 segundos"
+- **Fonte:** reel do Instagram `DfphRvFBx54` (31,5 s, vertical, 60 fps), enviado pelo usuário.
+- **Data:** 2026-12-11
+- **Estudo completo:** `/home/user/estudo-reel-20-principios-ux-animacao.md` (estrutura, fala, os 20 painéis Before/After e detalhes de execução).
+- **Status:** estudado; ainda não aplicado.
+
+**Pontos aplicáveis:**
+- **Formato "falar para a câmera + prova na tela":**
+  - A pessoa ocupa o quadro todo e o painel branco fica na metade de baixo.
+  - Uma lista numerada se preenche ao ritmo da fala.
+  - Um cronômetro vermelho de LED para na última palavra e prova "em menos de 30 s".
+  - Serve para um vídeo de "o que o RelayVoid responde em X segundos", com um relógio real.
+- **Painel Before/After lado a lado**, com a mesma moldura, o mesmo cursor e o mesmo gatilho. A comparação é imediata. Serve para mostrar "cliente espera 40 min" contra "RelayVoid responde na hora" sem inventar número: o tempo vem do cronômetro do próprio vídeo.
+- **Mostrador mono com número na tela** (0 ms, 150 ms, 2.000 ms) transforma a regra em algo que se vê. Só usar números reais do produto.
+- **Rastro de cópias que somem** mostra velocidade e espaçamento sem texto. É o mesmo princípio do desfoque do estudo 10, aplicado a um objeto simples.
+- **Princípios de motion que casam com o que já fiz:**
+  - Slow in, slow out (as curvas monotônicas do estudo 10).
+  - Arcos (o cartão e o anel).
+  - Antecipação e follow through (o balanço do cartão depois da batida).
+  - Staging (um cartão em foco, o resto borrado, como na grade do fim).
+- **Regras de UX para o produto, só como ideia de conteúdo (não afirmam nada do RelayVoid):** responder em menos de 400 ms (Doherty), poucas opções (Hick), blocos de até 7 itens (Miller), aceitar entrada bagunçada (Postel). Quem decide se viram conteúdo é o usuário.
+- **Gancho final por comentário:** "Comment 'motion'" e a oferta de enviar a skill. É um funil de isca digital. Para o RelayVoid só serviria com uma isca real que existe (ex.: o guia de 3 passos de conexão por QR code).
+- **Estrutura de legenda:** a frase do tópico numa barra preta de canto reto, sobre o painel. Única legenda além da lista.
+
+**Resultados da aplicação:**
+- (preencher quando aplicar)
+- **O que mudar:**
+
+---
+
 ## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
 - **Dados novos (2026-12-10):**
   - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).
