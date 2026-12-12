@@ -2,6 +2,8 @@
 # Reinstala skills e ferramentas usadas nos vídeos (rodar numa sessão nova)
 set -e
 T=$(mktemp -d); S=/root/.claude/skills; mkdir -p $S
+cp -r /home/user/estudos-aplicaveis/skills/. $S/   # todas as skills salvas no repositório
+(cd $S/reanimate/scripts 2>/dev/null && bun install >/dev/null 2>&1 || npm i >/dev/null 2>&1)
 git clone -q --depth 1 https://github.com/greensock/gsap-skills $T/gsap && cp -r $T/gsap/skills/gsap-* $S/
 git clone -q --depth 1 https://github.com/remotion-dev/skills $T/rem && cp -r $T/rem/skills/remotion-* $S/
 git clone -q --depth 1 https://github.com/Vincentwei1021/video-shotcraft $S/video-shotcraft && rm -rf $S/video-shotcraft/.git
