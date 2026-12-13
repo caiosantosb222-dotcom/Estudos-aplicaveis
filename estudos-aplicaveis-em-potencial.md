@@ -418,6 +418,35 @@ Registro vivo. Cada vídeo novo e cada melhoria entram aqui, com data e fonte.
 
 ---
 
+## 15. Réplica v2 do anúncio da squad.com no HyperFrames (aplica os estudos 8, 10 e 13)
+- **Fonte:** o mesmo anúncio da squad.com (36,7 s). Pedido: "Faça o vídeo dnv, aquele que você fez não estava fluido estava faltando muita coisa use a skill direito".
+- **Data:** 2026-12-12
+- **Arquivos:** `projetos/relayvoid-replica-v2/` (`film/` é o projeto HyperFrames: `index.html`, `assets/js/`, `SPEC.md`, `REVIEW.md`; `render/relayvoid-replica-v2.mp4`; `ref/` tem os quadros da referência).
+- **Status:** pronto; aguardando a opinião do usuário.
+
+**Por que a v1 ficou abaixo da referência:**
+- Sem desfoque de movimento: a referência tem obturador de ~1/40 s; a v1 tinha quadros nítidos que "piscavam".
+- Curvas chutadas em vez de medidas; sem comparar lado a lado.
+- Não usei as medições já feitas nos estudos 8, 10 e 13.
+- Faltavam materiais e transições: vidro, brilho, profundidade, poeira, câmera sempre andando, mosaico, flash invertido, anel 3D.
+- Voz Kokoro acelerada soava robótica.
+
+**Pontos aplicáveis:**
+- **Desfoque de movimento do HyperFrames:** `data-motion-blur="on"`, obturador 270°, `data-motion-blur-events="on"` quando tudo vem de `render(t)`. 10 amostras ficam iguais a 32 no olho e cortam o render pela metade.
+- **`snapshot --against <referência>`** monta pares render | referência: achou 5 diferenças em uma passada.
+- **Medir a palavra na referência:** a lista começa ~2x o tamanho do painel e encolhe a cada item (2,1 → 1,1).
+- **Flash invertido:** inverter um fundo vermelho dá azul-esverdeado; em paleta preto/branco usar `invert(1) saturate(0)`.
+- **Telemetria:** `HYPERFRAMES_NO_TELEMETRY=1` e `DO_NOT_TRACK=1` nos comandos.
+- **Fonte parecida com a da referência:** Satoshi (Fontshare, uso comercial livre), com itálico verdadeiro.
+
+**Resultados da aplicação:**
+- 35,6 s, 1080x1920, 30 q/s, render em 25 min 36 s (1 worker, GPU por software). Desfoque em 79 elementos, 0 quadros com falha.
+- `check`: 0 erros. Áudio final −14,2 LUFS, pico −3,2 dBFS (o render saiu com −12,1; baixei 2 dB no arquivo e no projeto).
+- Custo $0: voz ElevenLabs (plano gratuito: conferir se permite uso comercial antes de anunciar), música Mixkit, efeitos Pixabay, fonte Satoshi.
+- **Opinião do usuário:** (aguardando)
+
+---
+
 ## Produto: RelayVoid (informado pelo usuário, 2026-12-07; dados novos em 2026-12-10)
 - **Dados novos (2026-12-10):**
   - **Dor:** perder cliente por demorar a responder no WhatsApp; responder sempre as mesmas perguntas (horário, preço, entrega, endereço).
